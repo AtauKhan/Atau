@@ -75,13 +75,12 @@ FILMS = [
     ("film-material", "One material", "Blueprint film, 0:32", "work"),
     ("film-bangkok", "Bangkok industrial lookbook", "Social teaser, 0:12", "work"),
     ("film-mousaf", "Mousaf app promo", "Side project, 0:48", "side"),
-    ("film-side", "Side project", "Side project, 0:45", "side"),
     ("film-thailand", "Thailand", "Travel, 0:14", "side"),
 ]
 
 
 def film_card(f, title, meta):
-    poster = M + ("poster-side.jpg" if f == "film-side" else f + ".jpg")
+    poster = M + f + ".jpg"
     return (f'<button class="film" type="button" data-film="{M}{f}.mp4" data-poster="{poster}" data-title="{escape(title)}">'
             f'<div class="pic"><img src="{poster}" alt="" loading="lazy"><span class="play">Play</span></div>'
             f'<h3>{escape(title)}</h3><p>{escape(meta)}</p></button>')
@@ -311,7 +310,7 @@ films = head("Films", "Brand films, product launches, explainers, data stories a
 </div></section>
 <section class="band"><div class="wrap">
   <h2>Side projects</h2>
-  <p class="sub">A promo for an app, a small business film and a travel edit.</p>
+  <p class="sub">An app promo and a travel edit.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m, k in FILMS if k == "side")}</div>
 </div></section>
 {PLAYER}
