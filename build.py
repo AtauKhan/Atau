@@ -222,12 +222,6 @@ mtr = [("Visual_10_fare_discount.png.jpg", "Fare discount offer visual"), ("visu
 experience = head("Experience", "Logistics, account management, digital marketing, events and B2B sales, across five Hong Kong companies.") + f"""
 <section class="wrap">{"".join(job_html(*j) for j in jobs)}</section>
 
-<section class="band mist mt"><div class="wrap">
-  <h2>Campaign work at MTR</h2>
-  <p class="sub">First-time offer visuals, emails and a push notification I worked on for MTR Mobile station retail promotions in summer 2023.</p>
-  <div class="mtr">{"".join(f'<figure><div class="shot"><img src="{O}{f}" alt="{escape(a)}" loading="lazy"></div><figcaption>{escape(a)}</figcaption></figure>' for f, a in mtr)}</div>
-  <figure class="mt" style="max-width:520px"><div class="shot"><img src="{O}Push.png" alt="MTR Mobile push notifications in Chinese and English" loading="lazy"></div><figcaption>Push notifications, Chinese and English</figcaption></figure>
-</div></section>
 
 <section class="band"><div class="wrap">
   <h2>Skills</h2>
@@ -294,6 +288,13 @@ work = head("Sales and marketing work", "Websites and systems I built, plus the 
 </div></section>
 
 <section class="band mist"><div class="wrap">
+  <h2>MTR campaign work</h2>
+  <p class="sub">First-time offer visuals, emails and a push notification I worked on for MTR Mobile station retail promotions in summer 2023.</p>
+  <div class="mtr">{"".join(f'<figure><div class="shot"><img src="{O}{f}" alt="{escape(a)}" loading="lazy"></div><figcaption>{escape(a)}</figcaption></figure>' for f, a in mtr)}</div>
+  <figure class="mt" style="max-width:520px"><div class="shot"><img src="{O}Push.png" alt="MTR Mobile push notifications in Chinese and English" loading="lazy"></div><figcaption>Push notifications, Chinese and English</figcaption></figure>
+</div></section>
+
+<section class="band"><div class="wrap">
   <h2>Research and strategy</h2>
   <p class="sub">Market research, pricing analysis, regulation briefs and trip reports for management and customers.</p>
   <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in papers)}</div>
