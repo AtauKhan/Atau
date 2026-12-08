@@ -117,10 +117,10 @@ home = f"""
   <div class="ledger">
     <div><b>100M+</b><p>Annual units in the first major deal, closed inside four months.</p><small>Deal closing, LOGOS Packaging</small></div>
     <div><b>60M+</b><p>Annual units in the second, with a negotiated contract and rebate scheme.</p><small>Negotiation, LOGOS Packaging</small></div>
-    <div><b>4</b><p>Sales and business systems built in-house: CRM, quotes, documents and projects.</p><small>Sales operations, LOGOS Packaging</small></div>
+    <div><b>25+</b><p>Key accounts I manage, while building a strong pipeline of new business.</p><small>Key account management, LOGOS Packaging</small></div>
     <div><b>28%</b><p>More repeat orders and higher client retention.</p><small>Account management, Atlantica</small></div>
     <div><b>33%</b><p>Faster issue resolution across 10+ suppliers and 22+ orders a month.</p><small>Customer service, Atlantica</small></div>
-    <div><b>80%</b><p>Less processing time from the Smart Leasing Projects website.</p><small>Digital, MTR</small></div>
+    <div><b>80%</b><p>Less leasing processing time from the MTR Shops leasing website.</p><small>Digital, MTR</small></div>
   </div>
 </div></section>
 
@@ -141,13 +141,13 @@ home = f"""
 # ---------- About ----------
 bring = [
     ("B2B sales and closing", "Two enterprise deals closed in four months. Contract and rebate terms negotiated directly with customers.", "LOGOS"),
-    ("Key accounts and retention", "Repeat orders and retention up 28% through proactive account management.", "Atlantica, LOGOS"),
-    ("Business development", "New markets and customers found through research, trade shows, import data and AI-assisted prospecting.", "LOGOS"),
+    ("Key accounts and retention", "25+ key accounts managed at LOGOS. Repeat orders and retention up 28% at Atlantica through proactive account care.", "LOGOS, Atlantica"),
+    ("Business development and pipeline", "New customers and markets found through import data, LinkedIn, exhibitions and AI research agents I built, all kept in a strong, forecast pipeline.", "LOGOS"),
     ("Marketing and brand", "Company-wide collateral, a brochure series, product launches and input on brand positioning.", "LOGOS"),
     ("Digital and content", "Websites, films, LinkedIn campaigns, A/B testing and campaigns for events with 10,000+ visitors.", "MTR, GREEN Hospitality, LOGOS"),
     ("Sales operations and AI", "CRM, quoting and document systems built in-house, plus AI tools and automated workflows for the team.", "LOGOS"),
     ("Operations and supply chain", "10+ suppliers and 22+ live orders a month coordinated, with shipments, tracking and documents handled end to end.", "Atlantica, DHL"),
-    ("Trade shows and events", "Booth graphics for an exhibition at BITEC Bangkok, the Saudi Food 2026 trade-show report, and a Hong Kong Tourism Board event with 10,000+ visitors.", "LOGOS, GREEN Hospitality"),
+    ("Exhibitions and events", "Organised LOGOS at Pet Fair South East Asia 2026 in Bangkok: booth design, contractor and promotion. Also the Saudi Food 2026 report and a 10,000+ visitor event.", "LOGOS, GREEN Hospitality"),
     ("Data and reporting", "Excel, SQL, Python and Power BI analysis, pricing research and performance reviews presented to the CEO.", "LOGOS, MTR, DHL"),
 ]
 about = head("A seller who can also market and build.",
@@ -185,7 +185,9 @@ jobs = [
     ("Sales and Marketing Manager", "LOGOS Packaging Holdings Ltd", "Jun 2026 to present, reporting to the CEO", True, [
         "Closed two major deals within four months: 100M+ and 60M+ annual packaging units.",
         "Negotiated complex commercial terms, including a customer contract and rebate scheme.",
-        "Manage B2B key accounts and open new customers and markets.",
+        "Manage 25+ B2B key accounts and keep a strong pipeline of new business.",
+        "Find new customers and markets through import data, LinkedIn, exhibitions and AI research agents I built.",
+        "Organised LOGOS at Pet Fair South East Asia 2026, BITEC Bangkok: designed the booth, worked with the contractor and promoted it.",
         "Built four internal systems: CRM, document, quotation and project management.",
         "Brought in AI integration, digital workflows, interactive websites and online forms.",
         "Produced company-wide marketing material and contributed to brand positioning."]),
@@ -256,7 +258,45 @@ papers = [
     ("Executive presentation", "Company pitch for senior buyers."),
     ("Sales performance reviews", "Results reported to the CEO."),
 ]
-work = head("Sales and marketing work", "Websites and systems I built, plus the campaigns, collateral and research behind the sales.") + f"""
+NEWBIZ = [
+    ("Research the market", "Import and customs data show which brands buy pouches and where from. I add exhibitor lists from trade shows and searches in LinkedIn Sales Navigator."),
+    ("Let AI agents do the first pass", "AI research agents I built on a local model research each company, check it on the web and export qualified leads to Excel, so I start with a list, not a blank page."),
+    ("Qualify and prioritise", "Every lead is checked and scored against our ideal customer, so my time goes to buyers who fit and are ready to move."),
+    ("Reach out personally", "Personal emails and LinkedIn messages written for each company. A sample is checked before any bulk send, and follow-ups go out on a set rhythm."),
+    ("Meet face to face", "Exhibitions are where conversations become deals. I meet buyers at our booth and walk the show to find new ones."),
+    ("Keep the pipeline strong", "Every lead, quote and deal sits in the CRM I built, with a forecast I report to the CEO. Won customers join my 25+ key accounts."),
+]
+PETFAIR = [
+    ("Designed the booth", "A 6 m by 4 m open booth, 4.4 m high, with display walls for wet and dry pet food packaging, a screen, product showcase pillars and a meeting area."),
+    ("Worked with the contractor", "Briefed the booth builder and worked with them from the design drawings to the finished stand."),
+    ("Promoted it", "An email banner for our campaigns to visitor lists, LinkedIn posts and a 60 by 80 cm product showcase board for the stand."),
+    ("Worked the show", "Met pet food brands and buyers at Booth 017 and brought the new contacts into the sales pipeline."),
+]
+PF = "assets/petfair/"
+
+work = head("Sales and marketing work", "How I find and grow business, the exhibitions I run, and the websites, systems and campaigns behind the sales.") + f"""
+<section class="band ink"><div class="wrap">
+  <h2>How I find new business</h2>
+  <p class="sub">I manage 25+ key accounts at LOGOS Packaging and keep a strong pipeline of new ones. This is how a stranger becomes a customer.</p>
+  <ol class="steps">{"".join(f'<li><h3>{escape(h)}</h3><p>{escape(t)}</p></li>' for h, t in NEWBIZ)}</ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Pet Fair South East Asia 2026</h2>
+  <p class="sub">BITEC, Bangkok, 28 to 30 October 2026, Booth 017. I organised LOGOS Packaging's exhibition from the first sketch to the show floor.</p>
+  <div class="feature" style="border-top:0;padding-bottom:16px">
+    <div class="cols" style="grid-template-columns:1fr;gap:20px;margin-top:0">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(t)}</p></div>' for h, t in PETFAIR)}</div>
+    <figure><div class="shot"><button class="zoom" type="button" data-full="{PF}booth-front.jpg" data-cap="Booth 017 design, front view"><img src="{PF}booth-front.jpg" alt="3D design of the LOGOS Packaging booth, front view, with display walls for wet and dry pet food packaging" loading="lazy"></button></div><figcaption>My booth design, front view. Select any image to enlarge it.</figcaption></figure>
+  </div>
+  <div class="vis tall" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
+    <figure><button class="zoom" type="button" data-full="{PF}booth-side.jpg" data-cap="Booth design, side view"><img src="{PF}booth-side.jpg" alt="Booth design, side view" loading="lazy"></button><figcaption>Side view</figcaption></figure>
+    <figure><button class="zoom" type="button" data-full="{PF}booth-back.jpg" data-cap="Booth design, rear view"><img src="{PF}booth-back.jpg" alt="Booth design, rear view" loading="lazy"></button><figcaption>Rear view</figcaption></figure>
+    <figure><button class="zoom" type="button" data-full="{PF}booth-plan.jpg" data-cap="Booth floor plan, 6 m by 4 m"><img src="{PF}booth-plan.jpg" alt="Booth floor plan, 6 m by 4 m" loading="lazy"></button><figcaption>Floor plan for the contractor</figcaption></figure>
+    <figure><button class="zoom" type="button" data-full="{PF}showcase-board.jpg" data-cap="Product showcase board, 60 by 80 cm"><img src="{PF}showcase-board.jpg" alt="Sustainable pet packaging showcase board for Booth 017" loading="lazy"></button><figcaption>Product showcase board</figcaption></figure>
+  </div>
+  <figure class="mt"><button class="zoom" type="button" data-full="{PF}email-banner.jpg" data-cap="Email banner promoting Booth 017"><img src="{PF}email-banner.jpg" alt="Email banner: visit LOGOS at Pet Fair South East Asia, 28 to 30 October 2026, Booth 017" loading="lazy"></button><figcaption>Email banner for the visitor campaign</figcaption></figure>
+</div></section>
+
 <section class="wrap">
   <div class="feature"><div><h2>A website that sells</h2><p>An interactive 3D product configurator. Visitors build their product, compare options and ask for a quote, so browsing turns into qualified leads.</p><ul class="tags"><li>Lead generation</li><li>Conversion</li><li>React</li><li>Three.js</li></ul></div>
     <div class="shot"><img src="{M}shot-3d.jpg" alt="3D packaging configurator website with a pouch and format choices" loading="lazy"></div></div>
@@ -336,6 +376,16 @@ VIS = [
         (P + "side-bazaar-day.jpg", "Side project, Bazaar Day style"),
         (P + "side-granny-square.jpg", "Side project, Granny Square style"),
     ]),
+    ("Exhibition: Pet Fair South East Asia 2026", "My booth design and promotion for LOGOS Packaging at BITEC, Bangkok, Booth 017.", "wide", [
+        ("assets/petfair/booth-front.jpg", "Booth design, front view"),
+        ("assets/petfair/booth-side.jpg", "Booth design, side view"),
+        ("assets/petfair/booth-back.jpg", "Booth design, rear view"),
+        ("assets/petfair/booth-plan.jpg", "Booth floor plan, 6 m by 4 m"),
+        ("assets/petfair/booth-elevation.jpg", "Booth front elevation"),
+        ("assets/petfair/booth-section.jpg", "Booth side elevation"),
+        ("assets/petfair/showcase-board.jpg", "Product showcase board, 60 by 80 cm"),
+        ("assets/petfair/email-banner.jpg", "Email banner promoting Booth 017"),
+    ]),
     ("Brochures and sales sheets", "Sales collateral for LOGOS Packaging: a four-brochure series and a one-page product sheet for the Mono PP retort pouch launch.", "tall", [
         (M + "brochure-1.jpg", "Company profile brochure"),
         (M + "brochure-2.jpg", "Pet food brochure"),
@@ -372,6 +422,12 @@ VIS = [
         (O + "123333.jpeg", "Hong Kong harbour and skyline at sunset"),
     ]),
 ]
+LIGHTBOX = """
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <div class="player-top"><h3>Image</h3><button class="close" type="button">Close</button></div>
+  <img src="" alt="">
+</dialog>
+"""
 visuals = head("Posters and visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards. Select any image to see it full size.") + "".join(
     f'<section class="band{" mist" if i % 2 else ""}"><div class="wrap"><h2>{escape(t)}</h2><p class="sub">{escape(d)}</p>'
     f'<div class="vis {shape}">'
@@ -390,13 +446,13 @@ FIT = [
     ("Growing revenue and negotiating high-value packages",
      "Within four months at LOGOS I closed two enterprise deals worth 100M+ and 60M+ packaging units a year, and negotiated the customer contract and rebate scheme myself."),
     ("Finding new exhibitors in the packaging ecosystem",
-     "I sell for exactly the kind of company that exhibits at packaging shows: a packaging manufacturer. I prospect through trade-show research, import data and AI research agents I built, then score and qualify each lead."),
+     "I sell for exactly the kind of company that exhibits at packaging shows: a packaging manufacturer. I find new business through import data, LinkedIn, exhibitor lists and AI research agents I built, then score and qualify each lead before I reach out."),
     ("Key accounts and cross-selling",
-     "At Atlantica I grew repeat orders and client retention by 28%. At LOGOS I manage B2B key accounts and look for the next product each customer can use."),
+     "I manage 25+ key accounts at LOGOS and look for the next product each customer can use. At Atlantica I grew repeat orders and client retention by 28%."),
     ("The full exhibitor lifecycle",
      "I run outreach from first contact to signed deal: researched prospects, personal emails, planned follow-ups and negotiation, then onboarding and account care after the sale."),
     ("Representing the brand at industry events",
-     "I prepared booth graphics for an international exhibition at BITEC, Bangkok, wrote the Saudi Food 2026 trade-show report for management, and helped deliver a Hong Kong Tourism Board event with 10,000+ visitors."),
+     "I organised LOGOS Packaging's exhibition at Pet Fair South East Asia 2026 in Bangkok: I designed the booth, worked with the contractor and promoted it to visitors. I also wrote the Saudi Food 2026 trade-show report and helped deliver a Hong Kong Tourism Board event with 10,000+ visitors."),
     ("CRM pipeline, forecast and reporting",
      "I built our company CRM over 16 versions, plus quoting and project systems. I keep a forecast and report sales performance directly to the CEO."),
     ("Working with marketing, operations and event teams",
@@ -412,7 +468,7 @@ apply = f"""
   <div>
     <p class="lede" style="margin:0 0 10px;font-weight:700;color:var(--ink)">For the Infopro Digital hiring team: Sales Manager, Asia Pacific, MakeUp in and LUXE PACK</p>
     <h1 style="max-width:18ch">I sell packaging. Now I want to sell the shows packaging companies need.</h1>
-    <p class="lede">I'm Ata-ur-Rehman, Sales and Marketing Manager at LOGOS Packaging in Hong Kong. I know the exhibitor's side of the booth: what a packaging supplier needs from a show, how it decides to buy, and how it measures the return. In my first four months I closed <strong class="hl draw">two enterprise deals worth 160 million units a year</strong>.</p>
+    <p class="lede">I'm Ata-ur-Rehman, Sales and Marketing Manager at LOGOS Packaging in Hong Kong. I know the exhibitor's side of the booth: what a packaging supplier needs from a show, how it decides to buy, and how it measures the return. I've designed and run a booth at Pet Fair South East Asia myself. In my first four months I closed <strong class="hl draw">two enterprise deals worth 160 million units a year</strong>.</p>
     <div class="actions"><a class="btn" href="mailto:{EMAIL}?subject=Sales%20Manager%2C%20Asia%20Pacific">Email me</a><a class="btn light" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a><a class="btn light" href="experience.html">Full experience</a></div>
   </div>
 </section>
@@ -422,7 +478,7 @@ apply = f"""
   <div class="ledger" style="border-top-color:#fff">
     <div><b>160M+</b><p>Annual packaging units across two enterprise deals, closed within four months.</p><small style="color:#b8c4d6">Revenue generation</small></div>
     <div><b>28%</b><p>More repeat orders and higher client retention.</p><small style="color:#b8c4d6">Key account management</small></div>
-    <div><b>10,000+</b><p>Visitors at a Hong Kong Tourism Board event I helped deliver.</p><small style="color:#b8c4d6">Events</small></div>
+    <div><b>25+</b><p>Key accounts I manage at LOGOS, alongside a strong new-business pipeline.</p><small style="color:#b8c4d6">Account management</small></div>
   </div>
 </div></section>
 
@@ -436,7 +492,7 @@ apply = f"""
   <h2>From the exhibitor's side</h2>
   <p class="sub">Material I've made to sell packaging at shows and to buyers.</p>
   <div class="cols">
-    <figure><div class="shot"><img src="{M}guide-pet.jpg" alt="Trade-show graphic for an international exhibition at BITEC, Bangkok" loading="lazy"></div><figcaption>Booth graphics, BITEC Bangkok</figcaption></figure>
+    <figure><div class="shot"><img src="assets/petfair/booth-front.jpg" alt="My booth design for LOGOS at Pet Fair South East Asia 2026" loading="lazy"></div><figcaption>My booth design, Pet Fair South East Asia 2026</figcaption></figure>
     <figure><div class="shot"><img src="assets/posters/mono-pp-sales-sheet-1.jpg" alt="Mono PP retort pouch product sheet" loading="lazy"></div><figcaption>Product sheet for a launch</figcaption></figure>
     <figure><div class="shot"><img src="{M}brochure-1.jpg" alt="Company profile brochure" loading="lazy"></div><figcaption>Company brochure series</figcaption></figure>
   </div>
@@ -532,7 +588,7 @@ CONTENT = {
     "index.html": ("Home", "Ata-ur-Rehman (Atau): B2B sales, business development and marketing in Hong Kong.", home),
     "about.html": ("About", "About Ata-ur-Rehman: background, strengths, roles and leadership.", about),
     "experience.html": ("Experience", "Work history, campaign work, skills and education.", experience),
-    "work.html": ("Sales & marketing", "Websites, sales systems, campaigns, collateral and research.", work),
+    "work.html": ("Sales & marketing", "New business, exhibitions, websites, sales systems, campaigns and research.", work + LIGHTBOX),
     "films.html": ("Films", "Brand films, product launches, explainers and data stories.", films),
     "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
