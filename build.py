@@ -20,6 +20,8 @@ PAGES = [
     ("tools.html", "GitHub tools"),
     ("contact.html", "Contact"),
 ]
+# Pages for one application: built and published, but kept out of the menu and search engines.
+UNLISTED = {"infopro-digital.html"}
 
 
 def layout(file, title, desc, body):
@@ -34,7 +36,7 @@ def layout(file, title, desc, body):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(t)}</title>
-<meta name="description" content="{escape(desc)}">
+<meta name="description" content="{escape(desc)}">{'<meta name="robots" content="noindex">' if file in UNLISTED else ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -145,6 +147,7 @@ bring = [
     ("Digital and content", "Websites, films, LinkedIn campaigns, A/B testing and campaigns for events with 10,000+ visitors.", "MTR, GREEN Hospitality, LOGOS"),
     ("Sales operations and AI", "CRM, quoting and document systems built in-house, plus AI tools and automated workflows for the team.", "LOGOS"),
     ("Operations and supply chain", "10+ suppliers and 22+ live orders a month coordinated, with shipments, tracking and documents handled end to end.", "Atlantica, DHL"),
+    ("Trade shows and events", "Booth graphics for an exhibition at BITEC Bangkok, the Saudi Food 2026 trade-show report, and a Hong Kong Tourism Board event with 10,000+ visitors.", "LOGOS, GREEN Hospitality"),
     ("Data and reporting", "Excel, SQL, Python and Power BI analysis, pricing research and performance reviews presented to the CEO.", "LOGOS, MTR, DHL"),
 ]
 about = head("A seller who can also market and build.",
@@ -166,9 +169,9 @@ about = head("A seller who can also market and build.",
 
 <section class="band"><div class="wrap">
   <h2>Roles I fit</h2>
-  <ul class="tags"><li>Sales Manager</li><li>Account Manager</li><li>Key Account Manager</li><li>Business Development Manager</li><li>Marketing Manager</li><li>Digital Marketing Manager</li><li>Brand and Content Marketing</li><li>Partnerships</li><li>Sales Operations</li><li>Customer Success</li><li>Commercial Strategy</li><li>Data and Marketing Analyst</li></ul>
+  <ul class="tags"><li>Sales Manager</li><li>Account Manager</li><li>Key Account Manager</li><li>Regional Sales Manager, Asia Pacific</li><li>Exhibition and trade-show sales</li><li>Business Development Manager</li><li>Marketing Manager</li><li>Digital Marketing Manager</li><li>Brand and Content Marketing</li><li>Partnerships</li><li>Sales Operations</li><li>Customer Success</li><li>Commercial Strategy</li><li>Data and Marketing Analyst</li></ul>
   <h2 class="mt">Industries</h2>
-  <ul class="tags"><li>Manufacturing and FMCG supply</li><li>Logistics</li><li>Transport and property</li><li>Hospitality and events</li><li>B2B trading and sourcing</li></ul>
+  <ul class="tags"><li>Packaging manufacturing</li><li>Manufacturing and FMCG supply</li><li>Trade shows and events</li><li>Logistics</li><li>Transport and property</li><li>Hospitality and events</li><li>B2B trading and sourcing</li></ul>
   <h2 class="mt">Leadership</h2>
   <div class="cols two">
     <div class="block"><h3>EM-Power Society</h3><p>Social Operations Officer, July 2022 to June 2024. Planned and ran society events, represented the society at workshops and fairs, and produced its social media content.</p></div>
@@ -367,6 +370,80 @@ visuals = head("Posters and visuals", "Posters, brochures, sales sheets, social 
 </dialog>
 """
 
+# ---------- Tailored application page (not in the menu) ----------
+FIT = [
+    ("Commercial development across Asia Pacific",
+     "Based in Hong Kong, I work between head office and our factories in mainland China, and I've worked on trade-show projects for Saudi Arabia and Bangkok. I find and open new B2B customers and markets for LOGOS Packaging."),
+    ("Growing revenue and negotiating high-value packages",
+     "Within four months at LOGOS I closed two enterprise deals worth 100M+ and 60M+ packaging units a year, and negotiated the customer contract and rebate scheme myself."),
+    ("Finding new exhibitors in the packaging ecosystem",
+     "I sell for exactly the kind of company that exhibits at packaging shows: a packaging manufacturer. I prospect through trade-show research, import data and AI research agents I built, then score and qualify each lead."),
+    ("Key accounts and cross-selling",
+     "At Atlantica I grew repeat orders and client retention by 28%. At LOGOS I manage B2B key accounts and look for the next product each customer can use."),
+    ("The full exhibitor lifecycle",
+     "I run outreach from first contact to signed deal: researched prospects, personal emails, planned follow-ups and negotiation, then onboarding and account care after the sale."),
+    ("Representing the brand at industry events",
+     "I prepared booth graphics for an international exhibition at BITEC, Bangkok, wrote the Saudi Food 2026 trade-show report for management, and helped deliver a Hong Kong Tourism Board event with 10,000+ visitors."),
+    ("CRM pipeline, forecast and reporting",
+     "I built our company CRM over 16 versions, plus quoting and project systems. I keep a forecast and report sales performance directly to the CEO."),
+    ("Working with marketing, operations and event teams",
+     "I also run marketing at LOGOS: brochures, launch films, LinkedIn campaigns and trade-show material. Before that I coordinated 10+ suppliers and 22+ live orders a month, and spent four years in operations at DHL."),
+]
+PLAN = [
+    ("First 30 days", "Learn the MakeUp in and LUXE PACK offer, the pricing of booths, sponsorships and communication tools, and the current Asia Pacific accounts. Meet the key exhibitors with the Sales Director."),
+    ("Days 31 to 60", "Build a scored prospect list by country and segment: packaging suppliers, OEM and ODM makers, decoration and beauty tech. Start outreach and book meetings around Cosmoprof Asia and other regional shows."),
+    ("Days 61 to 90", "Close the first new exhibitors, rebook returning ones early, and put cross-selling between MakeUp in and LUXE PACK into every account plan. Report pipeline and forecast every week."),
+]
+apply = f"""
+<section class="wrap hero" style="grid-template-columns:1fr">
+  <div>
+    <p class="lede" style="margin:0 0 10px;font-weight:700;color:var(--ink)">For the Infopro Digital hiring team: Sales Manager, Asia Pacific, MakeUp in and LUXE PACK</p>
+    <h1 style="max-width:18ch">I sell packaging. Now I want to sell the shows packaging companies need.</h1>
+    <p class="lede">I'm Ata-ur-Rehman, Sales and Marketing Manager at LOGOS Packaging in Hong Kong. I know the exhibitor's side of the booth: what a packaging supplier needs from a show, how it decides to buy, and how it measures the return. In my first four months I closed <strong class="hl draw">two enterprise deals worth 160 million units a year</strong>.</p>
+    <div class="actions"><a class="btn" href="mailto:{EMAIL}?subject=Sales%20Manager%2C%20Asia%20Pacific">Email me</a><a class="btn light" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a><a class="btn light" href="experience.html">Full experience</a></div>
+  </div>
+</section>
+
+<section class="band ink"><div class="wrap">
+  <h2>Results that match the brief</h2>
+  <div class="ledger" style="border-top-color:#fff">
+    <div><b>160M+</b><p>Annual packaging units across two enterprise deals, closed within four months.</p><small style="color:#b8c4d6">Revenue generation</small></div>
+    <div><b>28%</b><p>More repeat orders and higher client retention.</p><small style="color:#b8c4d6">Key account management</small></div>
+    <div><b>10,000+</b><p>Visitors at a Hong Kong Tourism Board event I helped deliver.</p><small style="color:#b8c4d6">Events</small></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What the role needs, and what I've done</h2>
+  <p class="sub">Each responsibility in the job description, matched with my experience.</p>
+  <div class="tools">{"".join(f'<div class="tool" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr)"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in FIT)}</div>
+</div></section>
+
+<section class="band mist"><div class="wrap">
+  <h2>From the exhibitor's side</h2>
+  <p class="sub">Material I've made to sell packaging at shows and to buyers.</p>
+  <div class="cols">
+    <figure><div class="shot"><img src="{M}guide-pet.jpg" alt="Trade-show graphic for an international exhibition at BITEC, Bangkok" loading="lazy"></div><figcaption>Booth graphics, BITEC Bangkok</figcaption></figure>
+    <figure><div class="shot"><img src="assets/posters/mono-pp-sales-sheet-1.jpg" alt="Mono PP retort pouch product sheet" loading="lazy"></div><figcaption>Product sheet for a launch</figcaption></figure>
+    <figure><div class="shot"><img src="{M}brochure-1.jpg" alt="Company profile brochure" loading="lazy"></div><figcaption>Company brochure series</figcaption></figure>
+  </div>
+  <div class="actions"><a class="btn light" href="work.html">Sales and marketing work</a><a class="btn light" href="films.html">Launch films</a></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How I'd start</h2>
+  <p class="sub">A first plan, to refine with the Asia Pacific Sales Director.</p>
+  <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in PLAN)}</div>
+</div></section>
+
+<section class="band mist"><div class="wrap">
+  <h2>Let's talk.</h2>
+  <p class="sub">Based in Hong Kong.</p>
+  <p class="mail" id="email">{EMAIL}</p>
+  <div class="actions"><button class="btn" id="copy" type="button">Copy email</button><a class="btn light" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+"""
+
 # ---------- Data projects ----------
 GH = "https://github.com/AtauKhan/PortfolioProjects/blob/main/"
 dproj = [
@@ -448,6 +525,7 @@ CONTENT = {
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
     "tools.html": ("GitHub tools", "Free browser tools for sales, outreach and everyday use.", tools),
     "contact.html": ("Contact", "Contact Ata-ur-Rehman.", contact),
+    "infopro-digital.html": ("Sales Manager, Asia Pacific", "Ata-ur-Rehman's application for Sales Manager, Asia Pacific, MakeUp in and LUXE PACK.", apply),
 }
 
 for f, (t, d, b) in CONTENT.items():
