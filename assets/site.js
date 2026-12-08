@@ -36,6 +36,18 @@
     dlg.addEventListener('close', () => v.pause());
   }
 
+  // Image viewer
+  const lb = document.getElementById('lightbox');
+  if (lb) {
+    const img = lb.querySelector('img'), cap = lb.querySelector('h3');
+    document.querySelectorAll('[data-full]').forEach(b => b.addEventListener('click', () => {
+      img.src = b.dataset.full; img.alt = b.dataset.cap; cap.textContent = b.dataset.cap;
+      lb.showModal();
+    }));
+    lb.querySelector('.close').addEventListener('click', () => lb.close());
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  }
+
   // Copy email
   const copy = document.getElementById('copy');
   if (copy) copy.addEventListener('click', () => {

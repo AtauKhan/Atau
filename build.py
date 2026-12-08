@@ -15,6 +15,7 @@ PAGES = [
     ("experience.html", "Experience"),
     ("work.html", "Sales & marketing"),
     ("films.html", "Films"),
+    ("visuals.html", "Posters & visuals"),
     ("data.html", "Data projects"),
     ("tools.html", "GitHub tools"),
     ("contact.html", "Contact"),
@@ -131,6 +132,7 @@ home = f"""
     <a href="experience.html"><h3>Experience</h3><p>Five Hong Kong companies, from DHL to LOGOS, plus education and skills.</p></a>
     <a href="work.html"><h3>Sales &amp; marketing</h3><p>Websites, sales systems, brochures, launches and research.</p></a>
     <a href="films.html"><h3>Films</h3><p>Brand films, product launches, explainers and side projects.</p></a>
+    <a href="visuals.html"><h3>Posters &amp; visuals</h3><p>Posters, brochures, sales sheets, social posts and campaign graphics.</p></a>
     <a href="data.html"><h3>Data projects</h3><p>Excel, SQL, Python, Power BI and Tableau work.</p></a>
     <a href="tools.html"><h3>GitHub tools</h3><p>Free browser tools for sales, outreach and everyday life.</p></a>
   </div>
@@ -316,6 +318,62 @@ films = head("Films", "Brand films, product launches, explainers, data stories a
 {PLAYER}
 """
 
+# ---------- Posters & visuals ----------
+P = "assets/posters/"
+VIS = [
+    ("Posters", "A stall poster for Side project, a small local business. I made the final poster plus three style options.", "tall", [
+        (P + "side-corner.jpg", "Side project stall poster, final version"),
+        (P + "side-midnight-velvet.jpg", "Side project, Midnight Velvet style"),
+        (P + "side-bazaar-day.jpg", "Side project, Bazaar Day style"),
+        (P + "side-granny-square.jpg", "Side project, Granny Square style"),
+    ]),
+    ("Brochures and sales sheets", "Sales collateral for LOGOS Packaging: a four-brochure series and a one-page product sheet for the Mono PP retort pouch launch.", "tall", [
+        (M + "brochure-1.jpg", "Company profile brochure"),
+        (M + "brochure-2.jpg", "Pet food brochure"),
+        (M + "brochure-3.jpg", "Food and beverage brochure"),
+        (M + "brochure-4.jpg", "Mono-material brochure"),
+        (P + "mono-pp-sales-sheet-1.jpg", "Mono PP retort pouch product sheet"),
+    ]),
+    ("Social posts and trade-show graphics", "LinkedIn launch posts, a trade-show graphic for BITEC Bangkok and a buyer's guide infographic.", "square", [
+        (M + "post-1.jpg", "LinkedIn launch post"),
+        (M + "post-2.jpg", "LinkedIn sustainability post"),
+        (M + "post-3.jpg", "LinkedIn technical post"),
+        (M + "guide-pet.jpg", "Pet food packaging trade-show graphic"),
+        (M + "guide-mono.jpg", "Mono-material packaging guide infographic"),
+    ]),
+    ("MTR campaign visuals", "Offer visuals, emails, push notifications and a how-to guide for MTR Mobile station retail promotions, summer 2023.", "wide", [
+        (O + "Visual_10_fare_discount.png.jpg", "$10 fare discount offer visual"),
+        (O + "visual_3000_points_Chinese.png.jpg", "3,000 MTR Points offer visual, Chinese"),
+        (O + "visual_Ecoupon.png.jpg", "$10 eCoupon offer visual"),
+        (P + "mtr-tutorial-1.jpg", "Point earning tutorial, steps 1 to 3"),
+        (P + "mtr-tutorial-2.jpg", "Point earning tutorial, steps 4 to 6"),
+        (O + "Push.png", "MTR Mobile push notifications"),
+        (O + "10_email.PNG", "Fare discount email"),
+        (O + "3000_email.PNG", "MTR Points email"),
+        (O + "egv_email.PNG", "eCoupon email"),
+    ]),
+    ("Dashboards", "Data dashboards from my analytics projects.", "wide", [
+        (O + "sales.png", "Retail pricing analytics dashboard"),
+        (O + "eco.png", "E-commerce retail dashboard"),
+        (O + "Flight.png", "Flight ticket prices dashboard"),
+        (O + "InstagramCloneDashboard.png", "Instagram clone data analysis dashboard"),
+    ]),
+    ("Photography", "Hong Kong, from the harbour and the hills.", "tall", [
+        (P + "hong-kong-hike.jpg", "Looking over Hong Kong from a hilltop"),
+        (O + "123333.jpeg", "Hong Kong harbour and skyline at sunset"),
+    ]),
+]
+visuals = head("Posters and visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards. Select any image to see it full size.") + "".join(
+    f'<section class="band{" mist" if i % 2 else ""}"><div class="wrap"><h2>{escape(t)}</h2><p class="sub">{escape(d)}</p>'
+    f'<div class="vis {shape}">'
+    + "".join(f'<figure><button class="zoom" type="button" data-full="{src}" data-cap="{escape(cap)}"><img src="{src}" alt="{escape(cap)}" loading="lazy"></button><figcaption>{escape(cap)}</figcaption></figure>' for src, cap in items)
+    + '</div></div></section>' for i, (t, d, shape, items) in enumerate(VIS)) + """
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <div class="player-top"><h3>Image</h3><button class="close" type="button">Close</button></div>
+  <img src="" alt="">
+</dialog>
+"""
+
 # ---------- Data projects ----------
 GH = "https://github.com/AtauKhan/PortfolioProjects/blob/main/"
 dproj = [
@@ -393,6 +451,7 @@ CONTENT = {
     "experience.html": ("Experience", "Work history, campaign work, skills and education.", experience),
     "work.html": ("Sales & marketing", "Websites, sales systems, campaigns, collateral and research.", work),
     "films.html": ("Films", "Brand films, product launches, explainers and side projects.", films),
+    "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
     "tools.html": ("GitHub tools", "Free browser tools for sales, outreach and everyday use.", tools),
     "contact.html": ("Contact", "Contact Ata-ur-Rehman.", contact),
