@@ -194,7 +194,8 @@ jobs = [
         "Coordinated 10+ suppliers and logistics partners across 22+ active orders a month.",
         "Cut average issue-resolution time by 33%."]),
     ("Retail Station / Management Intern", "MTR Corporation Limited", "Jun 2023 to Aug 2023", False, [
-        "Contributed to the Smart Leasing Projects website, reducing processing time by 80%, and used Python to gather and store its data.",
+        "Helped build the MTR Shops leasing website (leasing.mtrshops.com.hk), reducing processing time by 80%, and used Python to gather and store its data.",
+        "Worked on the marketing for the leasing website and MTR Mobile.",
         "Analysed revenue and rent data in Excel and Power BI to guide marketing campaigns.",
         "Supported MTR Mobile, digital marketing campaigns and A/B testing."]),
     ("Digital Marketing and Event Management Intern", "GREEN Hospitality", "Dec 2022 to Jan 2023", False, [
@@ -266,12 +267,24 @@ work = head("Sales and marketing work", "Websites and systems I built, plus the 
 </section>
 
 <section class="band mist"><div class="wrap">
+  <div class="feature" style="padding-top:0"><div><h2>MTR Shops leasing website</h2>
+    <p>The website where brands find and apply for shops in MTR stations. During my internship at MTR I helped build it, gathering and storing its data with Python, and worked on its marketing and A/B testing. It cut leasing processing time by 80%.</p>
+    <ul class="tags"><li>Lead generation</li><li>Leasing</li><li>Digital marketing</li><li>Python</li></ul>
+    <div class="actions"><a class="btn" href="https://leasing.mtrshops.com.hk/en" target="_blank" rel="noopener">Visit the live site</a></div></div>
+    <div class="shot"><img src="{M}shot-mtr-leasing.jpg" alt="MTR Shops leasing website home page: unlock business potential with station leasing opportunities" loading="lazy"></div></div>
+  <div class="cols two">
+    <figure><div class="shot"><img src="{M}shot-mtr-tours.jpg" alt="360-degree virtual tours of MTR stations" loading="lazy"></div><figcaption>360° virtual tours of stations, so brands can see a location before they visit.</figcaption></figure>
+    <figure><div class="shot"><img src="{M}shot-mtr-shops.jpg" alt="Available shops for lease with floor area and location" loading="lazy"></div><figcaption>Available shops with floor area and location, each linked to an enquiry.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
   <h2>Sales systems and AI</h2>
   <p class="sub">Tools I built for the sales team at LOGOS Packaging.</p>
   <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in built)}</div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band mist"><div class="wrap">
   <h2>Campaigns and collateral</h2>
   <p class="sub">A four-brochure sales series, a multi-channel product launch, trade-show graphics and a buyer's guide.</p>
   <div class="shelf">
@@ -290,14 +303,14 @@ work = head("Sales and marketing work", "Websites and systems I built, plus the 
     <figcaption>A buyer's guide to a regulation change that opens sales conversations.</figcaption></figure>
 </div></section>
 
-<section class="band mist"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>MTR campaign work</h2>
   <p class="sub">First-time offer visuals, emails and a push notification I worked on for MTR Mobile station retail promotions in summer 2023.</p>
   <div class="mtr">{"".join(f'<figure><div class="shot"><img src="{O}{f}" alt="{escape(a)}" loading="lazy"></div><figcaption>{escape(a)}</figcaption></figure>' for f, a in mtr)}</div>
   <figure class="mt" style="max-width:520px"><div class="shot"><img src="{O}Push.png" alt="MTR Mobile push notifications in Chinese and English" loading="lazy"></div><figcaption>Push notifications, Chinese and English</figcaption></figure>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band mist"><div class="wrap">
   <h2>Research and strategy</h2>
   <p class="sub">Market research, pricing analysis, regulation briefs and trip reports for management and customers.</p>
   <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in papers)}</div>
