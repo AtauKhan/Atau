@@ -74,9 +74,6 @@ FILMS = [
     ("film-ppwr", "The PPWR deadline", "Explainer, 0:45", "work"),
     ("film-box", "A box a year", "Data story, 0:28", "work"),
     ("film-material", "One material", "Blueprint film, 0:32", "work"),
-    ("film-bangkok", "Bangkok industrial lookbook", "Social teaser, 0:12", "work"),
-    ("film-mousaf", "Mousaf app promo", "Side project, 0:48", "side"),
-    ("film-thailand", "Thailand", "Travel, 0:14", "side"),
 ]
 
 
@@ -131,7 +128,7 @@ home = f"""
     <a href="about.html"><h3>About</h3><p>Who I am, what I bring and the roles I fit.</p></a>
     <a href="experience.html"><h3>Experience</h3><p>Five Hong Kong companies, from DHL to LOGOS, plus education and skills.</p></a>
     <a href="work.html"><h3>Sales &amp; marketing</h3><p>Websites, sales systems, brochures, launches and research.</p></a>
-    <a href="films.html"><h3>Films</h3><p>Brand films, product launches, explainers and side projects.</p></a>
+    <a href="films.html"><h3>Films</h3><p>Brand films, product launches, explainers and data stories.</p></a>
     <a href="visuals.html"><h3>Posters &amp; visuals</h3><p>Posters, brochures, sales sheets, social posts and campaign graphics.</p></a>
     <a href="data.html"><h3>Data projects</h3><p>Excel, SQL, Python, Power BI and Tableau work.</p></a>
     <a href="tools.html"><h3>GitHub tools</h3><p>Free browser tools for sales, outreach and everyday life.</p></a>
@@ -304,16 +301,11 @@ work = head("Sales and marketing work", "Websites and systems I built, plus the 
 """
 
 # ---------- Films ----------
-films = head("Films", "Brand films, product launches, explainers, data stories and social cuts. I wrote and produced them with AI and video tools.") + f"""
+films = head("Films", "Brand films, product launches, explainers and data stories. I wrote and produced them with AI and video tools.") + f"""
 <section class="band ink"><div class="wrap">
-  <h2>Work films</h2>
-  <p class="sub">Made for LOGOS Packaging, a flexible packaging manufacturer. Select a film to play it.</p>
+  <h2>Films for LOGOS Packaging</h2>
+  <p class="sub">Made for a flexible packaging manufacturer. Select a film to play it.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m, k in FILMS if k == "work")}</div>
-</div></section>
-<section class="band"><div class="wrap">
-  <h2>Side projects</h2>
-  <p class="sub">An app promo and a travel edit.</p>
-  <div class="films">{"".join(film_card(f, t, m) for f, t, m, k in FILMS if k == "side")}</div>
 </div></section>
 {PLAYER}
 """
@@ -450,7 +442,7 @@ CONTENT = {
     "about.html": ("About", "About Ata-ur-Rehman: background, strengths, roles and leadership.", about),
     "experience.html": ("Experience", "Work history, campaign work, skills and education.", experience),
     "work.html": ("Sales & marketing", "Websites, sales systems, campaigns, collateral and research.", work),
-    "films.html": ("Films", "Brand films, product launches, explainers and side projects.", films),
+    "films.html": ("Films", "Brand films, product launches, explainers and data stories.", films),
     "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
     "tools.html": ("GitHub tools", "Free browser tools for sales, outreach and everyday use.", tools),
