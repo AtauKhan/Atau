@@ -260,3 +260,8 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
 /* About: CV summary */
 .summary h2 { font-size: 1.6rem; margin-bottom: 14px; }
 .summary p { font-size: 1.12rem; line-height: 1.65; }
+
+/* certificate */
+.cert { margin-top: 14px; max-width: 360px; }
+.cert img { border-radius: 6px; box-shadow: 0 1px 0 var(--line), 0 6px 18px rgba(16,35,63,.12); }
+.cert figcaption { font-size: .9rem; color: var(--sub); margin-top: 8px; }
