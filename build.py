@@ -41,6 +41,7 @@ def layout(file, title, desc, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310233f'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' text-anchor='middle' fill='%23ffe14d'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -631,7 +632,7 @@ dproj = [
     ("python.jpg", "Automated API extraction in Python", "Pulls Amazon product data through an API on a schedule and appends it for price analysis.", [("View notebook", "Automate%20API%20Extraction%20%2B%20Appending%20Data.ipynb")]),
     ("Debt.jpeg", "Debt data presentation", "Cleans and visualises bilateral debt data into a presentation for senior leaders.", [("View slides", "Presentation_Debt.pptx"), ("View Excel", "Presentation-Data-Analysis.xlsx")]),
     ("Movies.jpeg", "Movie correlation in Python", "Investigates which film attributes correlate with box-office success.", [("View notebook", "Python%20-%20Movie.ipynb")]),
-    ("cienema.jpeg", "Market entry with data", "Uses data to guide a company's entry into the film industry.", [("View report", "Python_02.docx")]),
+    ("cienema.jpeg", "Market entry with data", "Uses data to guide a company's entry into the film industry.", []),
 ]
 dash = [("sales.png", "Retail pricing analytics"), ("eco.png", "E-commerce retail dashboard"),
         ("Flight.png", "Flight ticket prices dashboard"), ("InstagramCloneDashboard.png", "Instagram clone data analysis")]
