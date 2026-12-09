@@ -256,3 +256,7 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
 .path ul { margin: 0; padding-left: 18px; }
 .path ul li { margin: 5px 0; line-height: 1.5; }
 .path b { color: var(--ink); }
+
+/* About: CV summary */
+.summary h2 { font-size: 1.6rem; margin-bottom: 14px; }
+.summary p { font-size: 1.12rem; line-height: 1.65; }
