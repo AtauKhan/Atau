@@ -244,3 +244,15 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
 /* ad gallery */
 .edms.ads { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .edms.ads img { box-shadow: 0 1px 0 var(--line), 0 6px 18px rgba(16,35,63,.10); }
+
+/* About: career path */
+.path { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+.path > li { position: relative; padding: 0 0 30px 28px; }
+.path > li:last-child { padding-bottom: 4px; }
+.path > li::before { content: ""; position: absolute; left: -8px; top: 5px; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 4px var(--bg, #fff); }
+.path .yr { font-size: .9rem; font-weight: 600; color: var(--sub); }
+.path h3 { margin: 4px 0 2px; font-size: 1.35rem; }
+.path .org { color: var(--sub); margin: 0 0 10px; }
+.path ul { margin: 0; padding-left: 18px; }
+.path ul li { margin: 5px 0; line-height: 1.5; }
+.path b { color: var(--ink); }
