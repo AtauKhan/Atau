@@ -697,8 +697,6 @@ EDMS = [
 GADS = [
     ("g1-search", "Search ad", "Desktop search: Mono PP retort pouch, with sitelinks"),
     ("g2-search-mobile", "Mobile search ad", "Stand-up pouches, with image and callouts"),
-    ("g3-display", "Display ad", "300 by 250 banner on industry news sites"),
-    ("g4-responsive", "Responsive display ad", "Microwave self-venting pouch on mobile"),
     ("g5-video", "Video ad", "In-stream video: from print to pouch"),
 ]
 MADS = [
