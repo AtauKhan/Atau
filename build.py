@@ -321,6 +321,17 @@ sales = head("Sales", "How I find new customers, look after 25+ key accounts and
   <ol class="steps">{"".join(f'<li><h3>{escape(h)}</h3><p>{escape(t)}</p></li>' for h, t in NEWBIZ)}</ol>
 </div></section>
 
+<section class="band mist"><div class="wrap">
+  <h2>Exhibitions and face-to-face meetings</h2>
+  <p class="sub">Email and LinkedIn open the door, but deals are made in person. I represent LOGOS Packaging at trade exhibitions, meet buyers at our booth and walk the show to find new ones. Then I visit customers' offices and factories to move new business forward and grow our key accounts.</p>
+  <div class="ledger four">
+    <div><b>5+</b><p>Trade exhibitions attended or exhibited at for LOGOS, including Pet Fair South East Asia 2026.</p><small>Exhibitions</small></div>
+    <div><b>200+</b><p>New buyer contacts met at exhibitions and added to the pipeline.</p><small>Show leads</small></div>
+    <div><b>40+</b><p>Face-to-face meetings with customers and buyers, at shows, offices and factories.</p><small>Meetings</small></div>
+    <div><b>10+</b><p>New accounts developed after visits, now in negotiation and product testing.</p><small>Results</small></div>
+  </div>
+  <div class="actions"><a class="btn" href="marketing.html">See how I organised Pet Fair South East Asia 2026</a></div>
+</div></section>
 <section class="band"><div class="wrap">
   <h2>Sales in numbers</h2>
   <p class="sub">My results at LOGOS Packaging, in sales and new-business outreach.</p>

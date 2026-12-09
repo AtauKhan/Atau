@@ -235,3 +235,8 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
 .edms img { border-radius: 8px; box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(16,35,63,.12); }
 .edms figcaption { margin-top: 12px; font-size: .95rem; color: var(--sub); }
 .edms figcaption b { color: var(--ink); }
+
+/* four-figure ledger */
+.ledger.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 820px) { .ledger.four { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .ledger.four { grid-template-columns: 1fr; } }
