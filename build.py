@@ -483,12 +483,6 @@ films = head("Films", "Brand films, product launches, explainers and data storie
 # ---------- Posters & visuals ----------
 P = "assets/posters/"
 VIS = [
-    ("Posters", "A stall poster for Side project, a small local business. I made the final poster plus three style options.", "tall", [
-        (P + "side-corner.jpg", "Side project stall poster, final version"),
-        (P + "side-midnight-velvet.jpg", "Side project, Midnight Velvet style"),
-        (P + "side-bazaar-day.jpg", "Side project, Bazaar Day style"),
-        (P + "side-granny-square.jpg", "Side project, Granny Square style"),
-    ]),
     ("Exhibition: Pet Fair South East Asia 2026", "My booth design and promotion for LOGOS Packaging at BITEC, Bangkok, Booth 017.", "wide", [
         ("assets/petfair/booth-front.jpg", "Booth design, front view"),
         ("assets/petfair/booth-side.jpg", "Booth design, side view"),
