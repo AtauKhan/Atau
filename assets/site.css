@@ -209,3 +209,23 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
   .hl.draw { background-size: 100% 42%; }
   html { scroll-behavior: auto; }
 }
+
+/* Sales infographic */
+.infog { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 48px; margin-top: 44px; }
+.infog h3 { font-size: 1.25rem; margin-bottom: 18px; }
+.infog figcaption { color: var(--sub); margin-top: 16px; font-size: .98rem; max-width: 52ch; }
+.bars { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.bars li { display: grid; grid-template-columns: minmax(130px, 15ch) 1fr 3.2ch; align-items: center; gap: 14px; }
+.bars .lab { font-weight: 600; font-size: .95rem; line-height: 1.25; }
+.bars .bar { height: 26px; background: var(--mist); border-radius: 4px; overflow: hidden; }
+.bars .bar i { display: block; height: 100%; background: var(--ink); border-radius: 4px; }
+.bars.alt .bar i { background: var(--blue); }
+.bars li:first-child .bar i { background: var(--mark); }
+.bars b { font: 800 1.15rem/1 var(--display); text-align: right; }
+
+/* CRM: before and after */
+.fixes { list-style: none; padding: 0; margin: 36px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0 32px; border-top: 2px solid var(--ink); }
+.fixes li { padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
+.fixes .was { color: var(--sub); text-decoration: line-through; text-decoration-color: rgba(16,35,63,.35); }
+.fixes .now { font-weight: 600; margin-top: 6px; }
+@media (max-width: 560px) { .infog { grid-template-columns: 1fr; } .bars li { grid-template-columns: minmax(96px, 11ch) 1fr 3.2ch; gap: 10px; } }

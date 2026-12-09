@@ -13,7 +13,8 @@ PAGES = [
     ("index.html", "Home"),
     ("about.html", "About"),
     ("experience.html", "Experience"),
-    ("work.html", "Sales & marketing"),
+    ("sales.html", "Sales"),
+    ("marketing.html", "Marketing"),
     ("films.html", "Films"),
     ("visuals.html", "Posters & visuals"),
     ("data.html", "Data projects"),
@@ -79,6 +80,24 @@ FILMS = [
 ]
 
 
+LI_FILMS = [
+    ("li-splitflap", "Departures board", "LinkedIn film, 0:25"),
+    ("li-brief", "Can a retort pouch be recyclable?", "LinkedIn film, 0:25"),
+    ("li-qc", "Retort pouch quality control", "Pet food, 0:15"),
+    ("li-dry-standup", "Dry pet food stand-up pouch", "Pet food, 0:14"),
+    ("li-wet-pet", "Wet pet food retort pouch", "Pet food, 0:10"),
+    ("li-pasta", "Pasta sauce beyond the jar", "Ready meals, 0:13"),
+    ("li-lid", "Mono lidding film", "Meal cups, 0:12"),
+    ("li-ready-meal", "Ready meal retort pouch", "Ready meals, 0:07"),
+    ("li-dry-flatbottom", "Dry pet food flat bottom bag", "Pet food, 0:13"),
+    ("li-sustainable", "Flexible and future ready", "Sustainability, 0:36"),
+    ("li-recyclable", "Fully recyclable packaging", "Mono material, 0:07"),
+    ("li-monopp", "Meet the Mono PP retort pouch", "Product launch, 0:43"),
+    ("li-flatbottom", "Flat bottom pouch", "Product video, 0:19"),
+    ("li-spout", "Spout pouch", "Product video, 0:17"),
+]
+
+
 def film_card(f, title, meta):
     poster = M + f + ".jpg"
     return (f'<button class="film" type="button" data-film="{M}{f}.mp4" data-poster="{poster}" data-title="{escape(title)}">'
@@ -119,7 +138,7 @@ home = f"""
     <div><b>60M+</b><p>Annual units in the second, with a negotiated contract and rebate scheme.</p><small>Negotiation, LOGOS Packaging</small></div>
     <div><b>25+</b><p>Key accounts I manage, while building a strong pipeline of new business.</p><small>Key account management, LOGOS Packaging</small></div>
     <div><b>28%</b><p>More repeat orders and higher client retention.</p><small>Account management, Atlantica</small></div>
-    <div><b>33%</b><p>Faster issue resolution across 10+ suppliers and 22+ orders a month.</p><small>Customer service, Atlantica</small></div>
+    <div><b>8+</b><p>Live deals in my pipeline, each with a stage, a value and a next step.</p><small>Pipeline, LOGOS Packaging</small></div>
     <div><b>80%</b><p>Less leasing processing time from the MTR Shops leasing website.</p><small>Digital, MTR</small></div>
   </div>
 </div></section>
@@ -129,7 +148,8 @@ home = f"""
   <div class="dir">
     <a href="about.html"><h3>About</h3><p>Who I am, what I bring and the roles I fit.</p></a>
     <a href="experience.html"><h3>Experience</h3><p>Five Hong Kong companies, from DHL to LOGOS, plus education and skills.</p></a>
-    <a href="work.html"><h3>Sales &amp; marketing</h3><p>Websites, sales systems, brochures, launches and research.</p></a>
+    <a href="sales.html"><h3>Sales</h3><p>New business, 8+ live deals, sales numbers and the CRM I built.</p></a>
+    <a href="marketing.html"><h3>Marketing</h3><p>Exhibitions, LinkedIn video, email campaigns, websites and brands.</p></a>
     <a href="films.html"><h3>Films</h3><p>Brand films, product launches, explainers and data stories.</p></a>
     <a href="visuals.html"><h3>Posters &amp; visuals</h3><p>Posters, brochures, sales sheets, social posts and campaign graphics.</p></a>
     <a href="data.html"><h3>Data projects</h3><p>Excel, SQL, Python, Power BI and Tableau work.</p></a>
@@ -185,7 +205,7 @@ jobs = [
     ("Sales and Marketing Manager", "LOGOS Packaging Holdings Ltd", "Jun 2026 to present, reporting to the CEO", True, [
         "Closed two major deals within four months: 100M+ and 60M+ annual packaging units.",
         "Negotiated complex commercial terms, including a customer contract and rebate scheme.",
-        "Manage 25+ B2B key accounts and keep a strong pipeline of new business.",
+        "Manage 25+ B2B key accounts and keep 8+ live deals moving through the pipeline.",
         "Find new customers and markets through import data, LinkedIn, exhibitions and AI research agents I built.",
         "Organised LOGOS at Pet Fair South East Asia 2026, BITEC Bangkok: designed the booth, worked with the contractor and promoted it.",
         "Built four internal systems: CRM, document, quotation and project management.",
@@ -273,57 +293,127 @@ PETFAIR = [
     ("Worked the show", "Met pet food brands and buyers at Booth 017 and brought the new contacts into the sales pipeline."),
 ]
 PF = "assets/petfair/"
+CR = "assets/crm/"
+CN = "assets/casanoble/"
 
-work = head("Sales and marketing work", "How I find and grow business, the exhibitions I run, and the websites, systems and campaigns behind the sales.") + f"""
+# Outreach results, 10 Nov to 4 Dec 2026 (totals only, from my outreach KPI reports)
+FUNNEL = [
+    ("Pouch buyers found in import records", 355),
+    ("First emails sent", 269),
+    ("Delivered", 215),
+    ("Follow-ups sent", 152),
+]
+COUNTRIES = [("India", 55), ("Indonesia", 20), ("Peru", 17), ("Thailand", 9), ("Sri Lanka", 6), ("Ecuador", 6), ("Spain", 5), ("Malaysia", 5)]
+PIPE = [
+    ("8+ live deals", "Each deal has a stage, an estimated value, a probability and one next action with a date, so nothing waits on memory."),
+    ("Stage by stage", "Requirement, technical review, quotation, sample, customer testing, approval and purchase order. I know where every deal is and what moves it on."),
+    ("Weekly forecast", "Pipeline value and the deals likely to close, reported to the CEO from the CRM rather than from a spreadsheet."),
+    ("Factory in the loop", "Samples, artwork and test results are tracked with the factory team, so customers get answers fast."),
+]
+CRM_FIX = [
+    ("Before: customer details lived in emails, chats and personal spreadsheets.", "Now: one record per customer, with every contact, project, quotation and file."),
+    ("Before: nobody could see the whole pipeline without asking each salesperson.", "Now: a live dashboard shows pipeline by stage, value and risk for management."),
+    ("Before: quotations were rebuilt by hand in Word and Excel.", "Now: quotations are made from the project in a few clicks, with company terms filled in."),
+    ("Before: follow-ups were forgotten when things got busy.", "Now: My Work lists today's tasks, overdue items and meetings for each person."),
+    ("Before: leads from outreach were lost in separate files.", "Now: leads are scored, tracked by stage and turned into customers in one step."),
+    ("Before: anyone could see or change anything.", "Now: roles and permissions, so sales see their own accounts and managers see everything."),
+]
+
+def bars(rows, top, cls=""):
+    return "".join(f'<li><span class="lab">{escape(k)}</span><span class="bar"><i style="width:{max(3, round(v / top * 100))}%"></i></span><b>{v}</b></li>' for k, v in rows)
+
+def zoom(src, cap, alt):
+    return f'<button class="zoom" type="button" data-full="{src}" data-cap="{escape(cap)}"><img src="{src}" alt="{escape(alt)}" loading="lazy"></button>'
+
+sales = head("Sales", "How I find new customers, look after 25+ key accounts and keep 8+ deals moving, with the numbers and the system behind it.") + f"""
 <section class="band ink"><div class="wrap">
   <h2>How I find new business</h2>
-  <p class="sub">I manage 25+ key accounts at LOGOS Packaging and keep a strong pipeline of new ones. This is how a stranger becomes a customer.</p>
+  <p class="sub">I manage 25+ key accounts at LOGOS Packaging and keep 8+ deals moving at any time. This is how a stranger becomes a customer.</p>
   <ol class="steps">{"".join(f'<li><h3>{escape(h)}</h3><p>{escape(t)}</p></li>' for h, t in NEWBIZ)}</ol>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2>Pet Fair South East Asia 2026</h2>
-  <p class="sub">BITEC, Bangkok, 28 to 30 October 2026, Booth 017. I organised LOGOS Packaging's exhibition from the first sketch to the show floor.</p>
-  <div class="feature" style="border-top:0;padding-bottom:16px">
-    <div class="cols" style="grid-template-columns:1fr;gap:20px;margin-top:0">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(t)}</p></div>' for h, t in PETFAIR)}</div>
-    <figure><div class="shot"><button class="zoom" type="button" data-full="{PF}booth-front.jpg" data-cap="Booth 017 design, front view"><img src="{PF}booth-front.jpg" alt="3D design of the LOGOS Packaging booth, front view, with display walls for wet and dry pet food packaging" loading="lazy"></button></div><figcaption>My booth design, front view. Select any image to enlarge it.</figcaption></figure>
+  <h2>Sales in numbers</h2>
+  <p class="sub">My results at LOGOS Packaging. The outreach figures cover my email campaign to pouch buyers from 10 November to 4 December 2026.</p>
+  <div class="ledger">
+    <div><b>160M</b><p>Units a year from two enterprise deals I closed within four months.</p><small>Deal closing</small></div>
+    <div><b>25+</b><p>Key accounts I manage and grow.</p><small>Account management</small></div>
+    <div><b>8+</b><p>Live deals in my pipeline right now, each with a next step.</p><small>Pipeline</small></div>
   </div>
-  <div class="vis tall" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-    <figure><button class="zoom" type="button" data-full="{PF}booth-side.jpg" data-cap="Booth design, side view"><img src="{PF}booth-side.jpg" alt="Booth design, side view" loading="lazy"></button><figcaption>Side view</figcaption></figure>
-    <figure><button class="zoom" type="button" data-full="{PF}booth-back.jpg" data-cap="Booth design, rear view"><img src="{PF}booth-back.jpg" alt="Booth design, rear view" loading="lazy"></button><figcaption>Rear view</figcaption></figure>
-    <figure><button class="zoom" type="button" data-full="{PF}booth-plan.jpg" data-cap="Booth floor plan, 6 m by 4 m"><img src="{PF}booth-plan.jpg" alt="Booth floor plan, 6 m by 4 m" loading="lazy"></button><figcaption>Floor plan for the contractor</figcaption></figure>
-    <figure><button class="zoom" type="button" data-full="{PF}showcase-board.jpg" data-cap="Product showcase board, 60 by 80 cm"><img src="{PF}showcase-board.jpg" alt="Sustainable pet packaging showcase board for Booth 017" loading="lazy"></button><figcaption>Product showcase board</figcaption></figure>
+  <div class="infog">
+    <figure><h3>From import data to conversations</h3>
+      <ul class="bars">{bars(FUNNEL, 355)}</ul>
+      <figcaption>Email outreach to pouch buyers I found in customs import records. 80% of emails reached the inbox; addresses that bounced were removed for good.</figcaption></figure>
+    <figure><h3>Companies reached, top countries</h3>
+      <ul class="bars alt">{bars(COUNTRIES, 55)}</ul>
+      <figcaption>Plus 64 LinkedIn messages to buyers at 46 companies in 22 countries, written in English and Spanish.</figcaption></figure>
   </div>
-  <figure class="mt"><button class="zoom" type="button" data-full="{PF}email-banner.jpg" data-cap="Email banner promoting Booth 017"><img src="{PF}email-banner.jpg" alt="Email banner: visit LOGOS at Pet Fair South East Asia, 28 to 30 October 2026, Booth 017" loading="lazy"></button><figcaption>Email banner for the visitor campaign</figcaption></figure>
+</div></section>
+
+<section class="band mist"><div class="wrap">
+  <h2>A pipeline that keeps moving</h2>
+  <p class="sub">New business only counts when it turns into orders. This is how I keep 8+ deals on track.</p>
+  <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(t)}</p></div>' for h, t in PIPE)}</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The CRM I built</h2>
+  <p class="sub">LOGOS ran sales from emails and spreadsheets. I designed and built a web CRM for the whole team, refined over 16 versions, in English and Chinese. The screenshots use demo data; real customer data stays private.</p>
+  <figure class="mt"><div class="shot">{zoom(CR + "dashboard.jpg", "CRM dashboard: customers, pipeline by stage, meetings and priority tasks", "CRM dashboard with pipeline by stage, today's meetings and priority work")}</div>
+    <figcaption>The dashboard: pipeline by stage, confirmed sales, today's meetings and overdue tasks on one screen. Select any screenshot to enlarge it.</figcaption></figure>
+  <ul class="fixes">{"".join(f'<li><p class="was">{escape(a)}</p><p class="now">{escape(b)}</p></li>' for a, b in CRM_FIX)}</ul>
+  <div class="vis wide">
+    <figure><div class="shot">{zoom(CR + "projects.jpg", "Projects: every deal with stage, value, probability and expected order date", "CRM projects list")}</div><figcaption>Projects: every deal with its stage, value and probability</figcaption></figure>
+    <figure><div class="shot">{zoom(CR + "leads.jpg", "Leads: scored prospects with source and stage", "CRM leads list")}</div><figcaption>Leads: scored, with source and stage</figcaption></figure>
+    <figure><div class="shot">{zoom(CR + "mywork.jpg", "My Work: today's tasks, overdue items and meetings", "CRM My Work page")}</div><figcaption>My Work: today's tasks and meetings</figcaption></figure>
+    <figure><div class="shot">{zoom(CR + "reports.jpg", "Reports: pipeline, weighted pipeline and monthly sales", "CRM reports page")}</div><figcaption>Reports: weighted pipeline and monthly sales</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band mist"><div class="wrap">
+  <h2>Sales systems and AI</h2>
+  <p class="sub">The other tools I built for the sales team at LOGOS Packaging.</p>
+  <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in built)}</div>
 </div></section>
 
 <section class="wrap">
   <div class="feature"><div><h2>A website that sells</h2><p>An interactive 3D product configurator. Visitors build their product, compare options and ask for a quote, so browsing turns into qualified leads.</p><ul class="tags"><li>Lead generation</li><li>Conversion</li><li>React</li><li>Three.js</li></ul></div>
     <div class="shot"><img src="{M}shot-3d.jpg" alt="3D packaging configurator website with a pouch and format choices" loading="lazy"></div></div>
-  <div class="feature"><div><h2>Casanoble</h2><p>A retail website for a furniture brand, with a product configurator and live pricing that leads visitors to book a consultation.</p></div>
-    <div class="shot"><img src="{M}shot-casanoble.jpg" alt="Casanoble furniture website with a sofa configurator and live price" loading="lazy"></div></div>
   <div class="feature"><div><h2>Quotation form</h2><p>A guided customer form that captures every requirement up front, so quotes go out faster.</p></div>
     <div class="shot"><img src="{M}shot-quote.jpg" alt="Step-by-step customer requirement and quotation form" loading="lazy"></div></div>
 </section>
 
 <section class="band mist"><div class="wrap">
-  <div class="feature" style="padding-top:0"><div><h2>MTR Shops leasing website</h2>
-    <p>The website where brands find and apply for shops in MTR stations. During my internship at MTR I helped build it, gathering and storing its data with Python, and worked on its marketing and A/B testing. It cut leasing processing time by 80%.</p>
-    <ul class="tags"><li>Lead generation</li><li>Leasing</li><li>Digital marketing</li><li>Python</li></ul>
-    <div class="actions"><a class="btn" href="https://leasing.mtrshops.com.hk/en" target="_blank" rel="noopener">Visit the live site</a></div></div>
-    <div class="shot"><img src="{M}shot-mtr-leasing.jpg" alt="MTR Shops leasing website home page: unlock business potential with station leasing opportunities" loading="lazy"></div></div>
-  <div class="cols two">
-    <figure><div class="shot"><img src="{M}shot-mtr-tours.jpg" alt="360-degree virtual tours of MTR stations" loading="lazy"></div><figcaption>360° virtual tours of stations, so brands can see a location before they visit.</figcaption></figure>
-    <figure><div class="shot"><img src="{M}shot-mtr-shops.jpg" alt="Available shops for lease with floor area and location" loading="lazy"></div><figcaption>Available shops with floor area and location, each linked to an enquiry.</figcaption></figure>
-  </div>
+  <h2>Research and strategy</h2>
+  <p class="sub">Market research, pricing analysis, regulation briefs and reports for management and customers.</p>
+  <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in papers)}</div>
 </div></section>
+"""
 
+marketing = head("Marketing", "Exhibitions, LinkedIn video, email campaigns, websites and a brand I created.") + f"""
 <section class="band"><div class="wrap">
-  <h2>Sales systems and AI</h2>
-  <p class="sub">Tools I built for the sales team at LOGOS Packaging.</p>
-  <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in built)}</div>
+  <h2>Pet Fair South East Asia 2026</h2>
+  <p class="sub">BITEC, Bangkok, 28 to 30 October 2026, Booth 017. I organised LOGOS Packaging's exhibition from the first sketch to the show floor.</p>
+  <div class="feature" style="border-top:0;padding-bottom:16px">
+    <div class="cols" style="grid-template-columns:1fr;gap:20px;margin-top:0">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(t)}</p></div>' for h, t in PETFAIR)}</div>
+    <figure><div class="shot">{zoom(PF + "booth-front.jpg", "Booth 017 design, front view", "3D design of the LOGOS Packaging booth, front view, with display walls for wet and dry pet food packaging")}</div><figcaption>My booth design, front view. Select any image to enlarge it.</figcaption></figure>
+  </div>
+  <div class="vis tall" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
+    <figure>{zoom(PF + "booth-side.jpg", "Booth design, side view", "Booth design, side view")}<figcaption>Side view</figcaption></figure>
+    <figure>{zoom(PF + "booth-back.jpg", "Booth design, rear view", "Booth design, rear view")}<figcaption>Rear view</figcaption></figure>
+    <figure>{zoom(PF + "booth-plan.jpg", "Booth floor plan, 6 m by 4 m", "Booth floor plan, 6 m by 4 m")}<figcaption>Floor plan for the contractor</figcaption></figure>
+    <figure>{zoom(PF + "showcase-board.jpg", "Product showcase board, 60 by 80 cm", "Sustainable pet packaging showcase board for Booth 017")}<figcaption>Product showcase board</figcaption></figure>
+  </div>
+  <figure class="mt">{zoom(PF + "email-banner.jpg", "Email banner promoting Booth 017", "Email banner: visit LOGOS at Pet Fair South East Asia, 28 to 30 October 2026, Booth 017")}<figcaption>Email banner for the visitor campaign</figcaption></figure>
 </div></section>
 
+<section class="band ink"><div class="wrap">
+  <h2>LinkedIn video</h2>
+  <p class="sub">Since July 2026 I've made every video on the LOGOS Packaging LinkedIn page: product launches, pet food and ready-meal stories, explainers and data films. A few of them are below.</p>
+  <div class="films">{"".join(film_card(f, t, m) for f, t, m in LI_FILMS[:4])}</div>
+  <div class="actions"><a class="btn" href="films.html">See all {len(LI_FILMS) + 8} films</a></div>
+</div></section>
+{{EDM}}
 <section class="band mist"><div class="wrap">
   <h2>Campaigns and collateral</h2>
   <p class="sub">A four-brochure sales series, a multi-channel product launch, trade-show graphics and a buyer's guide.</p>
@@ -344,16 +434,34 @@ work = head("Sales and marketing work", "How I find and grow business, the exhib
 </div></section>
 
 <section class="band"><div class="wrap">
+  <div class="feature" style="padding-top:0"><div><h2>MTR Shops leasing website</h2>
+    <p>The website where brands find and apply for shops in MTR stations. During my internship at MTR I helped build it, gathering and storing its data with Python, and worked on its marketing and A/B testing. It cut leasing processing time by 80%.</p>
+    <ul class="tags"><li>Lead generation</li><li>Leasing</li><li>Digital marketing</li><li>Python</li></ul>
+    <div class="actions"><a class="btn" href="https://leasing.mtrshops.com.hk/en" target="_blank" rel="noopener">Visit the live site</a></div></div>
+    <div class="shot"><img src="{M}shot-mtr-leasing.jpg" alt="MTR Shops leasing website home page: unlock business potential with station leasing opportunities" loading="lazy"></div></div>
+  <div class="cols two">
+    <figure><div class="shot"><img src="{M}shot-mtr-tours.jpg" alt="360-degree virtual tours of MTR stations" loading="lazy"></div><figcaption>360° virtual tours of stations, so brands can see a location before they visit.</figcaption></figure>
+    <figure><div class="shot"><img src="{M}shot-mtr-shops.jpg" alt="Available shops for lease with floor area and location" loading="lazy"></div><figcaption>Available shops with floor area and location, each linked to an enquiry.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band mist"><div class="wrap">
   <h2>MTR campaign work</h2>
   <p class="sub">First-time offer visuals, emails and a push notification I worked on for MTR Mobile station retail promotions in summer 2023.</p>
   <div class="mtr">{"".join(f'<figure><div class="shot"><img src="{O}{f}" alt="{escape(a)}" loading="lazy"></div><figcaption>{escape(a)}</figcaption></figure>' for f, a in mtr)}</div>
   <figure class="mt" style="max-width:520px"><div class="shot"><img src="{O}Push.png" alt="MTR Mobile push notifications in Chinese and English" loading="lazy"></div><figcaption>Push notifications, Chinese and English</figcaption></figure>
 </div></section>
 
-<section class="band mist"><div class="wrap">
-  <h2>Research and strategy</h2>
-  <p class="sub">Market research, pricing analysis, regulation briefs and trip reports for management and customers.</p>
-  <div class="cols">{"".join(f'<div class="block"><h3>{escape(h)}</h3><p>{escape(p)}</p></div>' for h, p in papers)}</div>
+<section class="band"><div class="wrap">
+  <div class="feature" style="padding-top:0"><div><img src="{CN}logo.svg" alt="Casanoble logo" style="height:44px;width:auto;margin-bottom:18px">
+    <h2>Casanoble</h2>
+    <p>A made-to-measure furniture brand I created for Atlantica Corporation: the name, the logo, the look and the website. Customers design their own sofa in 3D, see the price change as they go and book a consultation, so the website does the first sales conversation.</p>
+    <ul class="tags"><li>Brand creation</li><li>Logo and identity</li><li>Website</li><li>3D configurator</li><li>Lead generation</li></ul></div>
+    <div class="shot">{zoom(CN + "configurator.jpg", "Casanoble website: design your sofa in 3D with a live price", "Casanoble website with a 3D sofa designer and live price")}</div></div>
+  <div class="cols two">
+    <figure><div class="shot">{zoom(CN + "process.jpg", "From floor plan to living room, in four steps", "Casanoble four-step process: consult, design in 3D, handcraft, deliver")}</div><figcaption>The customer journey, in four steps</figcaption></figure>
+    <figure><div class="shot">{zoom(CN + "swatches.jpg", "Free fabric swatches", "Casanoble fabric swatches: bouclé, linen, velvet, wool and leather")}</div><figcaption>Free swatches, so customers touch it before they choose</figcaption></figure>
+  </div>
 </div></section>
 """
 
@@ -363,6 +471,11 @@ films = head("Films", "Brand films, product launches, explainers and data storie
   <h2>Films for LOGOS Packaging</h2>
   <p class="sub">Made for a flexible packaging manufacturer. Select a film to play it.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m, k in FILMS if k == "work")}</div>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2>LinkedIn videos, July to December 2026</h2>
+  <p class="sub">Since July 2026 every video on the LOGOS Packaging LinkedIn page is mine. These are the product, pet food, ready-meal and sustainability videos, newest first.</p>
+  <div class="films">{"".join(film_card(f, t, m) for f, t, m in LI_FILMS)}</div>
 </div></section>
 {PLAYER}
 """
@@ -496,7 +609,7 @@ apply = f"""
     <figure><div class="shot"><img src="assets/posters/mono-pp-sales-sheet-1.jpg" alt="Mono PP retort pouch product sheet" loading="lazy"></div><figcaption>Product sheet for a launch</figcaption></figure>
     <figure><div class="shot"><img src="{M}brochure-1.jpg" alt="Company profile brochure" loading="lazy"></div><figcaption>Company brochure series</figcaption></figure>
   </div>
-  <div class="actions"><a class="btn light" href="work.html">Sales and marketing work</a><a class="btn light" href="films.html">Launch films</a></div>
+  <div class="actions"><a class="btn light" href="sales.html">Sales work</a><a class="btn light" href="marketing.html">Marketing work</a><a class="btn light" href="films.html">Launch films</a></div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -584,11 +697,14 @@ contact = head("Let's talk.", "Based in Hong Kong. Open to sales, marketing and 
 </section>
 """
 
+EDM = ""  # filled in once the HubSpot EDMs are approved
+
 CONTENT = {
     "index.html": ("Home", "Ata-ur-Rehman (Atau): B2B sales, business development and marketing in Hong Kong.", home),
     "about.html": ("About", "About Ata-ur-Rehman: background, strengths, roles and leadership.", about),
     "experience.html": ("Experience", "Work history, campaign work, skills and education.", experience),
-    "work.html": ("Sales & marketing", "New business, exhibitions, websites, sales systems, campaigns and research.", work + LIGHTBOX),
+    "sales.html": ("Sales", "New business, sales numbers, an 8+ deal pipeline and the CRM I built.", sales + LIGHTBOX),
+    "marketing.html": ("Marketing", "Exhibitions, LinkedIn video, email campaigns, websites and the Casanoble brand.", marketing.replace("{EDM}", EDM) + LIGHTBOX + PLAYER),
     "films.html": ("Films", "Brand films, product launches, explainers and data stories.", films),
     "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
@@ -596,6 +712,8 @@ CONTENT = {
     "contact.html": ("Contact", "Contact Ata-ur-Rehman.", contact),
     "infopro-digital.html": ("Sales Manager, Asia Pacific", "Ata-ur-Rehman's application for Sales Manager, Asia Pacific, MakeUp in and LUXE PACK.", apply),
 }
+
+(OUT / "work.html").write_text('<!doctype html><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=sales.html"><link rel="canonical" href="sales.html"><p>This page is now <a href="sales.html">Sales</a> and <a href="marketing.html">Marketing</a>.</p>', encoding="utf-8")
 
 for f, (t, d, b) in CONTENT.items():
     (OUT / f).write_text(layout(f, t, d, b), encoding="utf-8")
