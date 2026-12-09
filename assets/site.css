@@ -229,3 +229,9 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
 .fixes .was { color: var(--sub); text-decoration: line-through; text-decoration-color: rgba(16,35,63,.35); }
 .fixes .now { font-weight: 600; margin-top: 6px; }
 @media (max-width: 560px) { .infog { grid-template-columns: 1fr; } .bars li { grid-template-columns: minmax(96px, 11ch) 1fr 3.2ch; gap: 10px; } }
+
+/* EDM gallery */
+.edms { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 28px 20px; margin-top: 28px; align-items: start; }
+.edms img { border-radius: 8px; box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(16,35,63,.12); }
+.edms figcaption { margin-top: 12px; font-size: .95rem; color: var(--sub); }
+.edms figcaption b { color: var(--ink); }
