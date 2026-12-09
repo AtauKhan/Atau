@@ -455,6 +455,7 @@ marketing = head("Marketing", "Exhibitions, LinkedIn video, email campaigns, web
   <div class="mtr">{"".join(f'<figure><div class="shot"><img src="{O}{f}" alt="{escape(a)}" loading="lazy"></div><figcaption>{escape(a)}</figcaption></figure>' for f, a in mtr)}</div>
   <figure class="mt" style="max-width:520px"><div class="shot"><img src="{O}Push.png" alt="MTR Mobile push notifications in Chinese and English" loading="lazy"></div><figcaption>Push notifications, Chinese and English</figcaption></figure>
 </div></section>
+{{ADS}}
 
 <section class="band"><div class="wrap">
   <div class="feature" style="padding-top:0"><div><img src="{CN}logo.svg" alt="Casanoble logo" style="height:44px;width:auto;margin-bottom:18px">
@@ -737,7 +738,7 @@ CONTENT = {
     "about.html": ("About", "About Ata-ur-Rehman: background, strengths, roles and leadership.", about),
     "experience.html": ("Experience", "Work history, campaign work, skills and education.", experience + LIGHTBOX),
     "sales.html": ("Sales", "New business, sales numbers, an 8+ deal pipeline and the CRM I built.", sales + LIGHTBOX),
-    "marketing.html": ("Marketing", "Exhibitions, LinkedIn video, email campaigns, websites and the Casanoble brand.", marketing.replace("{EDM}", EDM + ADS) + LIGHTBOX + PLAYER),
+    "marketing.html": ("Marketing", "Exhibitions, LinkedIn video, email campaigns, websites and the Casanoble brand.", marketing.replace("{EDM}", EDM).replace("{ADS}", ADS) + LIGHTBOX + PLAYER),
     "films.html": ("Films", "Brand films, product launches, explainers and data stories.", films),
     "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
