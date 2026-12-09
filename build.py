@@ -175,8 +175,11 @@ about = head("A seller who can also market and build.",
 <section class="band" style="padding-top:8px"><div class="wrap story">
   <div class="prose summary">
     <h2>Professional summary</h2>
-    <p>Sales and Marketing Manager with 4+ years across B2B sales, key account management, marketing and operations in Hong Kong. At LOGOS Packaging I closed two enterprise deals worth 160M units a year within four months, and I manage 25+ key accounts worth 70M+ units a year.</p>
-    <p>I combine hands-on selling with data (Excel, SQL, Python, Power BI), digital marketing and sales systems, including a CRM I built for the whole team. Earlier roles at DHL, MTR and Atlantica, where I grew repeat orders by 28%.</p>
+    <p>Commercially minded Sales and Marketing Manager with 4+ years in B2B sales, key account management and marketing in Hong Kong. I win new business and keep it: at LOGOS Packaging I closed two enterprise deals worth 160M units a year within four months, and I look after 25+ key accounts worth 70M+ units a year.</p>
+    <p>I'm a hands-on problem solver. When the team needed a better way to work, I taught myself the tools and built it: a company-wide CRM, quotation and document systems, films, email campaigns and ads. I'm as comfortable reading data in Excel, SQL and Power BI as I am meeting buyers at an exhibition or presenting to the CEO.</p>
+    <p>People describe me as curious, persistent and reliable. I follow up until there's an answer, keep my promises to customers, and bring sales, marketing and the factory together to get orders delivered.</p>
+    <h3 class="mt">Key skills</h3>
+    <ul class="tags"><li>Key account management</li><li>New business development</li><li>Negotiation</li><li>B2B marketing</li><li>Exhibitions and events</li><li>CRM and sales systems</li><li>Data analysis</li><li>AI tools and automation</li></ul>
   </div>  <figure><div class="shot"><img src="{O}123333.jpeg" alt="Hong Kong harbour and skyline at sunset" loading="lazy"></div><figcaption>Based in Hong Kong.</figcaption></figure>
 </div>
 <div class="wrap"><div class="ledger four">
