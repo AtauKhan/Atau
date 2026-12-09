@@ -262,7 +262,7 @@ experience = head("Experience", "Logistics, account management, digital marketin
   <div class="skills">{"".join(f'<div><h3>{escape(h)}</h3><ul class="tags">{"".join(f"<li>{escape(s)}</li>" for s in items)}</ul></div>' for h, items in skills)}</div>
   <h2 class="mt">Education</h2>
   <div class="cols two">
-    <div class="block"><h3>Aspire Leaders Program</h3><p>Harvard University / Aspire Institute, completed December 2026. 40 hours of coursework in leadership, critical thinking and communication.</p><figure class="cert"><button class="zoom" type="button" data-full="assets/certs/aspire.jpg" data-cap="Aspire Leaders Program certificate, December 2026"><img src="assets/certs/aspire.jpg" alt="Aspire Institute certificate: 2026 Aspire Leaders Program, awarded to Ata-ur-Rehman" loading="lazy"></button><figcaption>Certificate of completion. Select to enlarge.</figcaption></figure></div>
+    <div class="block"><h3>Aspire Leaders Program</h3><p>Harvard University / Aspire Institute, completed December 2026. 40 hours of coursework in leadership, critical thinking and communication.</p><figure class="cert"><button class="zoom" type="button" data-full="assets/certs/aspire.jpg" data-cap="Aspire Leaders Program certificate, December 2026"><img src="assets/certs/aspire.jpg" alt="Aspire Institute certificate: 2026 Aspire Leaders Program, awarded to Ata-ur-Rehman"></button><figcaption>Certificate of completion. Select to enlarge.</figcaption></figure></div>
     <div class="block"><h3>BBA (Hons) in Marketing</h3><p>The Hang Seng University of Hong Kong, 2020 to 2024. Second Class Honours, Division 1.</p></div>
   </div>
   <div class="actions"><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">Full profile on LinkedIn</a></div>
