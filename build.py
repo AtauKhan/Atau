@@ -296,14 +296,6 @@ PF = "assets/petfair/"
 CR = "assets/crm/"
 CN = "assets/casanoble/"
 
-# Outreach results, 10 Nov to 4 Dec 2026 (totals only, from my outreach KPI reports)
-FUNNEL = [
-    ("Pouch buyers found in import records", 355),
-    ("First emails sent", 269),
-    ("Delivered", 215),
-    ("Follow-ups sent", 152),
-]
-COUNTRIES = [("India", 55), ("Indonesia", 20), ("Peru", 17), ("Thailand", 9), ("Sri Lanka", 6), ("Ecuador", 6), ("Spain", 5), ("Malaysia", 5)]
 PIPE = [
     ("8+ live deals", "Each deal has a stage, an estimated value, a probability and one next action with a date, so nothing waits on memory."),
     ("Stage by stage", "Requirement, technical review, quotation, sample, customer testing, approval and purchase order. I know where every deal is and what moves it on."),
@@ -319,9 +311,6 @@ CRM_FIX = [
     ("Before: anyone could see or change anything.", "Now: roles and permissions, so sales see their own accounts and managers see everything."),
 ]
 
-def bars(rows, top, cls=""):
-    return "".join(f'<li><span class="lab">{escape(k)}</span><span class="bar"><i style="width:{max(3, round(v / top * 100))}%"></i></span><b>{v}</b></li>' for k, v in rows)
-
 def zoom(src, cap, alt):
     return f'<button class="zoom" type="button" data-full="{src}" data-cap="{escape(cap)}"><img src="{src}" alt="{escape(alt)}" loading="lazy"></button>'
 
@@ -334,21 +323,17 @@ sales = head("Sales", "How I find new customers, look after 25+ key accounts and
 
 <section class="band"><div class="wrap">
   <h2>Sales in numbers</h2>
-  <p class="sub">My results at LOGOS Packaging. The outreach figures cover my email campaign to pouch buyers from 10 November to 4 December 2026.</p>
+  <p class="sub">My results at LOGOS Packaging, in sales and new-business outreach.</p>
   <div class="ledger">
     <div><b>160M</b><p>Units a year from two enterprise deals I closed within four months.</p><small>Deal closing</small></div>
     <div><b>25+</b><p>Key accounts I manage and grow.</p><small>Account management</small></div>
     <div><b>8+</b><p>Live deals in my pipeline right now, each with a next step.</p><small>Pipeline</small></div>
   </div>
-  <div class="infog">
-    <figure><h3>From import data to conversations</h3>
-      <ul class="bars">{bars(FUNNEL, 355)}</ul>
-      <figcaption>Email outreach to pouch buyers I found in customs import records. 80% of emails reached the inbox; addresses that bounced were removed for good.</figcaption></figure>
-    <figure><h3>Companies reached, top countries</h3>
-      <ul class="bars alt">{bars(COUNTRIES, 55)}</ul>
-      <figcaption>Plus 64 LinkedIn messages to buyers at 46 companies in 22 countries, written in English and Spanish.</figcaption></figure>
-  </div>
-</div></section>
+  <div class="ledger">
+    <div><b>350+</b><p>New prospects researched and qualified from global trade data.</p><small>Prospecting</small></div>
+    <div><b>80%</b><p>Of cold emails reached the inbox, with bounced addresses cleaned out.</p><small>Email outreach</small></div>
+    <div><b>20+</b><p>Countries reached by email and LinkedIn, in English and Spanish.</p><small>International reach</small></div>
+  </div></div></section>
 
 <section class="band mist"><div class="wrap">
   <h2>A pipeline that keeps moving</h2>
