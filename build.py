@@ -525,10 +525,6 @@ VIS = [
         (O + "Flight.png", "Flight ticket prices dashboard"),
         (O + "InstagramCloneDashboard.png", "Instagram clone data analysis dashboard"),
     ]),
-    ("Photography", "Hong Kong, from the harbour and the hills.", "tall", [
-        (P + "hong-kong-hike.jpg", "Looking over Hong Kong from a hilltop"),
-        (O + "123333.jpeg", "Hong Kong harbour and skyline at sunset"),
-    ]),
 ]
 LIGHTBOX = """
 <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
