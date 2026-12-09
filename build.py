@@ -18,7 +18,7 @@ PAGES = [
     ("films.html", "Films"),
     ("visuals.html", "Posters & visuals"),
     ("data.html", "Data projects"),
-    ("tools.html", "GitHub tools"),
+    ("tools.html", "Tools I build"),
     ("contact.html", "Contact"),
 ]
 # Pages for one application: built and published, but kept out of the menu and search engines.
@@ -153,7 +153,7 @@ home = f"""
     <a href="films.html"><h3>Films</h3><p>Brand films, product launches, explainers and data stories.</p></a>
     <a href="visuals.html"><h3>Posters &amp; visuals</h3><p>Posters, brochures, sales sheets, social posts and campaign graphics.</p></a>
     <a href="data.html"><h3>Data projects</h3><p>Excel, SQL, Python, Power BI and Tableau work.</p></a>
-    <a href="tools.html"><h3>GitHub tools</h3><p>Free browser tools for sales, outreach and everyday life.</p></a>
+    <a href="tools.html"><h3>Tools I build</h3><p>AI agents that run my outreach, plus free browser tools.</p></a>
   </div>
 </div></section>
 """
@@ -650,7 +650,37 @@ data = head("Data projects", "Analysis and dashboards in Excel, SQL, Python, Pow
 </div></section>
 """
 
-# ---------- GitHub tools ----------
+# ---------- Tools I build ----------
+AGENT_FLOW = [
+    ("Find", "The agent searches import shipment data and LinkedIn Sales Navigator for companies that already buy pouches."),
+    ("Check", "It removes anyone who is a customer, already contacted, bounced, replied or on the do-not-contact list."),
+    ("Verify", "It checks each company on the web and confirms the person still works there in a buying or packaging role."),
+    ("Write", "It finds the buyer's email and writes a personal first message for each lead."),
+    ("Approve", "It sends me a sample from my own Outlook. Nothing goes out until I approve it."),
+    ("Send and log", "Emails go one by one with my signature. Every send is logged in the tracker and the KPI report."),
+    ("Read replies", "It reads replies, cleans bounced addresses, logs each answer and stops chasing anyone who replied."),
+    ("Follow up", "After 5 days without a reply it prepares a follow-up, and the same sample and approval step starts again."),
+]
+AGENTS = [
+    ("Lead finder", "Finds 20 new pouch buyers per run from trade data, verifies them on the web, finds the right email and writes the drafts.", "Trade data, web search, Excel"),
+    ("Follow-up agent", "Cleans bounces, logs new replies, marks who is due for a follow-up after 5 days and sends after my approval.", "Outlook, Python, Excel"),
+    ("LinkedIn outreach agent", "Finds companies in Sales Navigator, checks the person and their role, and sends approved messages with a log of each one.", "Sales Navigator, Excel"),
+    ("Email sender", "Sends mail-merge emails from an Excel list, one person at a time, with my Outlook signature. It checks for bad and duplicate addresses first.", "Outlook, Python"),
+    ("Email campaign agent", "Builds HubSpot email campaigns for one segment at a time and reports open, click and bounce rates afterwards.", "HubSpot"),
+]
+AGENTS_HTML = f"""
+<section class="band ink"><div class="wrap">
+  <h2>AI agents for outreach</h2>
+  <p class="sub">I built a set of AI agents with Claude Code and Python that run my B2B outreach at LOGOS Packaging from start to finish: finding buyers, writing to them, reading their replies and following up. They do the repetitive work. I check and approve every message before it goes out.</p>
+  <ol class="steps">{"".join(f'<li><h3>{escape(h)}</h3><p>{escape(t)}</p></li>' for h, t in AGENT_FLOW)}</ol>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2>The agents</h2>
+  <p class="sub">Each agent does one job and hands over to the next. Customer data stays on my computer and in the company's own systems.</p>
+  <ul class="tags"><li>Claude Code</li><li>AI agents</li><li>Python</li><li>Outlook automation</li><li>Excel</li><li>HubSpot</li><li>LinkedIn Sales Navigator</li></ul>
+  <div class="tools">{"".join(f'<div class="tool agent"><h3>{escape(n)}</h3><p>{escape(d)}</p><div class="links" style="font-weight:400;color:var(--sub);white-space:normal">{escape(u)}</div></div>' for n, d, u in AGENTS)}</div>
+</div></section>
+"""
 tool_groups = [
     ("Sales and outreach", "A five-step toolkit: score leads, plan the cadence, write the email, track the deal and learn how AI agents can help.", [
         ("lead-scoring-tool", "Lead Scoring Tool", "Scores B2B leads 0 to 100 against your ideal customer, with adjustable weights and CSV export."),
@@ -672,8 +702,8 @@ tool_groups = [
         ("typing-speed-test", "Typing Speed Test", "Measures words per minute and accuracy in 15, 30 or 60-second rounds."),
     ]),
 ]
-tools = head("GitHub tools", "Free tools that run in the browser. No sign-up, and your data stays on your device.") + "".join(
-    f'<section class="band{" mist" if i % 2 else ""}"><div class="wrap"><h2>{escape(g)}</h2><p class="sub">{escape(gd)}</p><div class="tools">'
+tools = head("Tools I build", "AI agents that run my outreach, and free browser tools for sales, packaging and everyday life.") + AGENTS_HTML + f'<section class="wrap"><h2 style="margin-top:56px">Free browser tools</h2><p class="sub">Open source on GitHub. No sign-up, and your data stays on your device.</p></section>' + "".join(
+    f'<section class="band{"" if i % 2 else " mist"}"><div class="wrap"><h2>{escape(g)}</h2><p class="sub">{escape(gd)}</p><div class="tools">'
     + "".join(f'<div class="tool"><h3>{escape(n)}</h3><p>{escape(d)}</p><div class="links"><a href="https://ataukhan.github.io/{r}/" target="_blank" rel="noopener">Open</a><a href="{GITHUB}/{r}" target="_blank" rel="noopener">Code</a></div></div>' for r, n, d in items)
     + '</div></div></section>' for i, (g, gd, items) in enumerate(tool_groups)) + f"""
 <section class="wrap"><div class="actions"><a class="btn" href="{GITHUB}" target="_blank" rel="noopener">All repositories on GitHub</a></div></section>
@@ -741,7 +771,7 @@ CONTENT = {
     "films.html": ("Films", "Brand films, product launches, explainers and data stories.", films),
     "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
-    "tools.html": ("GitHub tools", "Free browser tools for sales, outreach and everyday use.", tools),
+    "tools.html": ("Tools I build", "AI agents for lead finding, outreach and follow-up, plus free browser tools.", tools),
     "contact.html": ("Contact", "Contact Ata-ur-Rehman.", contact),
     "infopro-digital.html": ("Sales Manager, Asia Pacific", "Ata-ur-Rehman's application for Sales Manager, Asia Pacific, MakeUp in and LUXE PACK.", apply),
 }
