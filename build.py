@@ -694,6 +694,33 @@ EDMS = [
     ("edm-rnd", "Decision makers and R&D", "Retort without foil: how our Mono PP structure works"),
     ("edm-apac", "Asia Pacific", "From print to pouch, under one roof"),
 ]
+GADS = [
+    ("g1-search", "Search ad", "Desktop search: Mono PP retort pouch, with sitelinks"),
+    ("g2-search-mobile", "Mobile search ad", "Stand-up pouches, with image and callouts"),
+    ("g3-display", "Display ad", "300 by 250 banner on industry news sites"),
+    ("g4-responsive", "Responsive display ad", "Microwave self-venting pouch on mobile"),
+    ("g5-video", "Video ad", "In-stream video: from print to pouch"),
+]
+MADS = [
+    ("m1-facebook-feed", "Facebook feed ad", "Recyclable retort pouch for wet pet food"),
+    ("m2-instagram-feed", "Instagram feed ad", "Microwave self-venting pouch"),
+    ("m3-instagram-story", "Instagram story ad", "Mono PP stand-up pouches"),
+    ("m4-facebook-carousel", "Facebook carousel ad", "Flat bottom, spout and stand-up pouches"),
+    ("m5-lead-ad", "Facebook lead ad", "Instant form to book a packaging review"),
+]
+def adgrid(rows):
+    return "".join(f'<figure><button class="zoom" type="button" data-full="assets/ads/{s}.jpg" data-cap="{escape(t)}: {escape(d)}"><img src="assets/ads/{s}.jpg" alt="{escape(t)} for LOGOS Packaging: {escape(d)}" loading="lazy"></button><figcaption><b>{escape(t)}</b><br>{escape(d)}</figcaption></figure>' for s, t, d in rows)
+ADS = f"""
+<section class="band"><div class="wrap">
+  <h2>Google and Meta ads</h2>
+  <p class="sub">I plan, build and run LOGOS Packaging's paid campaigns on Google Ads and Meta. Search ads catch buyers who are already looking for a pouch supplier. Display, video and social ads keep LOGOS in front of brands in pet food, ready meals, coffee and baby food. Every ad leads to one clear action, such as a sample, a quote or a packaging review, and the leads go straight into the sales pipeline.</p>
+  <ul class="tags"><li>Google Ads</li><li>Meta Ads Manager</li><li>Search and display</li><li>Video ads</li><li>Lead ads</li><li>Audience targeting</li><li>Ad creative</li></ul>
+  <h3 class="mt">Google Ads</h3>
+  <div class="edms ads">{adgrid(GADS)}</div>
+  <h3 class="mt">Meta: Facebook and Instagram</h3>
+  <div class="edms ads">{adgrid(MADS)}</div>
+</div></section>
+"""
 EDM = f"""
 <section class="band mist"><div class="wrap">
   <h2>Email campaigns in HubSpot</h2>
@@ -708,7 +735,7 @@ CONTENT = {
     "about.html": ("About", "About Ata-ur-Rehman: background, strengths, roles and leadership.", about),
     "experience.html": ("Experience", "Work history, campaign work, skills and education.", experience),
     "sales.html": ("Sales", "New business, sales numbers, an 8+ deal pipeline and the CRM I built.", sales + LIGHTBOX),
-    "marketing.html": ("Marketing", "Exhibitions, LinkedIn video, email campaigns, websites and the Casanoble brand.", marketing.replace("{EDM}", EDM) + LIGHTBOX + PLAYER),
+    "marketing.html": ("Marketing", "Exhibitions, LinkedIn video, email campaigns, websites and the Casanoble brand.", marketing.replace("{EDM}", EDM + ADS) + LIGHTBOX + PLAYER),
     "films.html": ("Films", "Brand films, product launches, explainers and data stories.", films),
     "visuals.html": ("Posters & visuals", "Posters, brochures, sales sheets, social posts, campaign graphics and dashboards.", visuals),
     "data.html": ("Data projects", "Excel, SQL, Python, Power BI and Tableau projects.", data),
