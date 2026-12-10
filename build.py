@@ -415,7 +415,7 @@ marketing = head("Marketing", "Exhibitions, LinkedIn video, email campaigns, web
 
 <section class="band ink"><div class="wrap">
   <h2>LinkedIn video</h2>
-  <p class="sub">In 2026 I made videos for the LOGOS Packaging LinkedIn page: product launches, pet food and ready-meal stories, explainers and data films. A few of them are below.</p>
+  <p class="sub">I made videos for the LOGOS Packaging LinkedIn page: product launches, pet food and ready-meal stories, explainers and data films. A few of them are below.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m in LI_FILMS[:4])}</div>
   <div class="actions"><a class="btn" href="films.html">See all {len(FILMS) + len(LI_FILMS)} films</a></div>
 </div></section>
@@ -480,7 +480,7 @@ films = head("Films", "Brand films, product launches, explainers and data storie
   <div class="films">{"".join(film_card(f, t, m) for f, t, m, k in FILMS if k == "work")}</div>
 </div></section>
 <section class="band"><div class="wrap">
-  <h2>LinkedIn videos in 2026</h2>
+  <h2>LinkedIn videos</h2>
   <p class="sub">Product, pet food, ready-meal and sustainability videos I made for the LOGOS Packaging LinkedIn page, newest first.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m in LI_FILMS)}</div>
 </div></section>
