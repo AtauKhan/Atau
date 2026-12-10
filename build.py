@@ -70,6 +70,7 @@ def head(h1, lede):
 
 # ---------- Films (shared by home and films page) ----------
 FILMS = [
+    ("film-spout-ppwr", "Mono PE spout pouch: ready for 2030?", "Product film, 0:36", "work"),
     ("film-trailer", "LOGOS brand trailer", "Brand film, 2:00", "work"),
     ("film-shelf", "From film to shelf", "Factory film, 1:00", "work"),
     ("film-hero", "Printed in-house", "Factory cut, 0:30", "work"),
@@ -414,9 +415,9 @@ marketing = head("Marketing", "Exhibitions, LinkedIn video, email campaigns, web
 
 <section class="band ink"><div class="wrap">
   <h2>LinkedIn video</h2>
-  <p class="sub">Since July 2026 I've made every video on the LOGOS Packaging LinkedIn page: product launches, pet food and ready-meal stories, explainers and data films. A few of them are below.</p>
+  <p class="sub">In 2026 I made videos for the LOGOS Packaging LinkedIn page: product launches, pet food and ready-meal stories, explainers and data films. A few of them are below.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m in LI_FILMS[:4])}</div>
-  <div class="actions"><a class="btn" href="films.html">See all {len(LI_FILMS) + 8} films</a></div>
+  <div class="actions"><a class="btn" href="films.html">See all {len(FILMS) + len(LI_FILMS)} films</a></div>
 </div></section>
 {{EDM}}
 <section class="band mist"><div class="wrap">
@@ -479,8 +480,8 @@ films = head("Films", "Brand films, product launches, explainers and data storie
   <div class="films">{"".join(film_card(f, t, m) for f, t, m, k in FILMS if k == "work")}</div>
 </div></section>
 <section class="band"><div class="wrap">
-  <h2>LinkedIn videos, July to December 2026</h2>
-  <p class="sub">Since July 2026 every video on the LOGOS Packaging LinkedIn page is mine. These are the product, pet food, ready-meal and sustainability videos, newest first.</p>
+  <h2>LinkedIn videos in 2026</h2>
+  <p class="sub">Product, pet food, ready-meal and sustainability videos I made for the LOGOS Packaging LinkedIn page, newest first.</p>
   <div class="films">{"".join(film_card(f, t, m) for f, t, m in LI_FILMS)}</div>
 </div></section>
 {PLAYER}
@@ -489,6 +490,10 @@ films = head("Films", "Brand films, product launches, explainers and data storie
 # ---------- Posters & visuals ----------
 P = "assets/posters/"
 VIS = [
+    ("Mono PE spout pouch, PPWR and SB 54", "Pack artwork for the LOGOS Packaging recyclable spout pouch, with a compliance summary for Europe and California on the back.", "tall", [
+        (P + "spout-ppwr-front.jpg", "Mono PE spout pouch, front"),
+        (P + "spout-ppwr-back.jpg", "Mono PE spout pouch, back"),
+    ]),
     ("Exhibition: Pet Fair South East Asia 2026", "My booth design and promotion for LOGOS Packaging at BITEC, Bangkok, Booth 017.", "wide", [
         ("assets/petfair/booth-front.jpg", "Booth design, front view"),
         ("assets/petfair/booth-side.jpg", "Booth design, side view"),
