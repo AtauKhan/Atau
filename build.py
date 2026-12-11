@@ -729,6 +729,7 @@ contact = head("Let's talk.", "Based in Hong Kong. Open to sales, marketing and 
 """
 
 EDMS = [
+    ("edm-cylinder-offer", "Offer email to new prospects", "We'll cover 20% of your cylinder cost"),
     ("edm-pet-food", "Pet food brands", "A recyclable retort pouch for wet pet food"),
     ("edm-ready-meals", "Ready meals and seafood", "Heat it in the pouch. No piercing needed."),
     ("edm-ppwr", "Europe and Turkey", "Is your packaging ready for PPWR?"),
@@ -762,9 +763,9 @@ ADS = f"""
 EDM = f"""
 <section class="band mist"><div class="wrap">
   <h2>Email campaigns in HubSpot</h2>
-  <p class="sub">I plan and build LOGOS Packaging's EDMs in HubSpot. Contacts are split into self-updating segments by market and industry, and each email speaks to one segment's real problem, with one idea and one button. These five are from December 2026.</p>
+  <p class="sub">I plan and build LOGOS Packaging's EDMs in HubSpot. Contacts are split into self-updating segments by market and industry, and each email speaks to one segment's real problem, with one idea and one button. These six are from December 2026, including a time-limited offer to new prospects that is claimed by simply replying and backed by a wall of the brands we already pack for.</p>
   <ul class="tags"><li>HubSpot</li><li>Segmentation</li><li>Email design</li><li>Copywriting</li><li>Personalisation</li></ul>
-  <div class="edms">{"".join(f'<figure><button class="zoom" type="button" data-full="assets/edm/{s}.jpg" data-cap="{escape(t)}"><img src="assets/edm/{s}.jpg" alt="EDM: {escape(t)}" loading="lazy"></button><figcaption><b>{escape(a)}</b><br>{escape(t)}</figcaption></figure>' for s, a, t in EDMS)}</div>
+  <div class="edms six">{"".join(f'<figure><button class="zoom" type="button" data-full="assets/edm/{s}.jpg" data-cap="{escape(t)}"><img src="assets/edm/{s}.jpg" alt="EDM: {escape(t)}" loading="lazy"></button><figcaption><b>{escape(a)}</b><br>{escape(t)}</figcaption></figure>' for s, a, t in EDMS)}</div>
 </div></section>
 """
 

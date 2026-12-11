@@ -242,6 +242,7 @@ dialog.lightbox img { max-width: 100%; max-height: calc(94vh - 60px); margin: 0 
 @media (max-width: 520px) { .ledger.four { grid-template-columns: 1fr; } }
 
 /* ad gallery */
+.edms.six { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
 .edms.ads { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .edms.ads img { box-shadow: 0 1px 0 var(--line), 0 6px 18px rgba(16,35,63,.10); }
 
